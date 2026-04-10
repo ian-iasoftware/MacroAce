@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "fc_0001",
+    "unit": 1,
+    "term": "Scarcity",
+    "definition": "The fundamental economic problem that human wants exceed available resources."
+  },
+  {
+    "id": "fc_0002",
+    "unit": 1,
+    "term": "Opportunity Cost",
+    "definition": "The value of the next best alternative foregone when making a choice."
+  },
+  {
+    "id": "fc_0003",
+    "unit": 1,
+    "term": "Production Possibilities Curve (PPC)",
+    "definition": "A graph showing the maximum combinations of two goods an economy can produce with available resources."
+  },
+  {
+    "id": "fc_0004",
+    "unit": 1,
+    "term": "Comparative Advantage",
+    "definition": "The ability to produce a good at a lower opportunity cost than another producer."
+  },
+  {
+    "id": "fc_0005",
+    "unit": 1,
+    "term": "Absolute Advantage",
+    "definition": "The ability to produce more of a good using the same amount of resources."
+  },
+  {
+    "id": "fc_0006",
+    "unit": 1,
+    "term": "Marginal Analysis",
+    "definition": "Decision-making that compares the additional benefits of an action to its additional costs."
+  },
+  {
+    "id": "fc_0007",
+    "unit": 1,
+    "term": "Factors of Production",
+    "definition": "Resources used to produce goods and services: land, labor, capital, and entrepreneurship."
+  },
+  {
+    "id": "fc_0008",
+    "unit": 1,
+    "term": "Trade-off",
+    "definition": "Giving up one thing to gain something else; a direct consequence of scarcity."
+  },
+  {
+    "id": "fc_0009",
+    "unit": 1,
+    "term": "Specialization",
+    "definition": "Concentrating production on goods for which a producer has a comparative advantage."
+  },
+  {
+    "id": "fc_0010",
+    "unit": 1,
+    "term": "Economic Growth",
+    "definition": "An outward shift of the PPC caused by increases in resources or technology."
+  },
+  {
+    "id": "fc_0011",
+    "unit": 1,
+    "term": "Circular Flow Model",
+    "definition": "A diagram showing the flow of goods, services, resources, and money between households and firms."
+  },
+  {
+    "id": "fc_0012",
+    "unit": 1,
+    "term": "Product Market",
+    "definition": "The market where goods and services are bought and sold between firms and households."
+  },
+  {
+    "id": "fc_0013",
+    "unit": 1,
+    "term": "Factor Market",
+    "definition": "The market where factors of production (labor, land, capital) are bought and sold."
+  },
+  {
+    "id": "fc_0014",
+    "unit": 1,
+    "term": "Positive Economics",
+    "definition": "Objective, fact-based statements about the economy that can be tested."
+  },
+  {
+    "id": "fc_0015",
+    "unit": 1,
+    "term": "Normative Economics",
+    "definition": "Value-based opinions about what economic policy should be."
+  },
+  {
+    "id": "fc_0016",
+    "unit": 1,
+    "term": "Capital Goods",
+    "definition": "Goods used to produce other goods and services, such as machinery and equipment."
+  },
+  {
+    "id": "fc_0017",
+    "unit": 1,
+    "term": "Consumer Goods",
+    "definition": "Goods produced for direct consumption by individuals."
+  },
+  {
+    "id": "fc_0018",
+    "unit": 1,
+    "term": "Efficiency",
+    "definition": "Producing at a point on the PPC where resources are fully and optimally utilized."
+  },
+  {
+    "id": "fc_0019",
+    "unit": 1,
+    "term": "Law of Increasing Opportunity Cost",
+    "definition": "As production of one good increases, the opportunity cost of producing additional units rises."
+  },
+  {
+    "id": "fc_0020",
+    "unit": 1,
+    "term": "Market Economy",
+    "definition": "An economic system where supply and demand determine the allocation of resources."
+  },
+  {
+    "id": "fc_0021",
+    "unit": 1,
+    "term": "Command Economy",
+    "definition": "An economic system where a central authority makes production and allocation decisions."
+  },
+  {
+    "id": "fc_0022",
+    "unit": 1,
+    "term": "Mixed Economy",
+    "definition": "An economic system combining elements of both market and command economies."
+  },
+  {
+    "id": "fc_0023",
+    "unit": 1,
+    "term": "Equilibrium Price",
+    "definition": "The price at which quantity demanded equals quantity supplied in a market."
+  },
+  {
+    "id": "fc_0024",
+    "unit": 1,
+    "term": "Surplus",
+    "definition": "A situation where quantity supplied exceeds quantity demanded at the current price."
+  },
+  {
+    "id": "fc_0025",
+    "unit": 1,
+    "term": "Shortage",
+    "definition": "A situation where quantity demanded exceeds quantity supplied at the current price."
+  },
+  {
+    "id": "fc_0026",
+    "unit": 1,
+    "term": "Price Ceiling",
+    "definition": "A government-imposed maximum price that can be charged for a good, set below equilibrium."
+  },
+  {
+    "id": "fc_0027",
+    "unit": 1,
+    "term": "Price Floor",
+    "definition": "A government-imposed minimum price that can be charged for a good, set above equilibrium."
+  },
+  {
+    "id": "fc_0028",
+    "unit": 1,
+    "term": "Demand",
+    "definition": "The quantity of a good or service consumers are willing and able to buy at various prices."
+  },
+  {
+    "id": "fc_0029",
+    "unit": 1,
+    "term": "Supply",
+    "definition": "The quantity of a good or service producers are willing and able to sell at various prices."
+  },
+  {
+    "id": "fc_0030",
+    "unit": 1,
+    "term": "Law of Demand",
+    "definition": "As the price of a good rises, the quantity demanded falls, ceteris paribus."
+  },
+  {
+    "id": "fc_0031",
+    "unit": 1,
+    "term": "Law of Supply",
+    "definition": "As the price of a good rises, the quantity supplied rises, ceteris paribus."
+  },
+  {
+    "id": "fc_0032",
+    "unit": 1,
+    "term": "Ceteris Paribus",
+    "definition": "A Latin phrase meaning 'all other things being equal,' used to isolate the effect of one variable."
+  },
+  {
+    "id": "fc_0033",
+    "unit": 1,
+    "term": "Consumer Surplus",
+    "definition": "The difference between what consumers are willing to pay and the market price."
+  },
+  {
+    "id": "fc_0034",
+    "unit": 1,
+    "term": "Producer Surplus",
+    "definition": "The difference between the market price and the minimum price at which producers are willing to sell."
+  },
+  {
+    "id": "fc_0035",
+    "unit": 1,
+    "term": "Deadweight Loss",
+    "definition": "The loss of total surplus that occurs when the market is not at the efficient equilibrium."
+  },
+  {
+    "id": "fc_0036",
+    "unit": 1,
+    "term": "Complements",
+    "definition": "Goods that are used together; an increase in the price of one decreases demand for the other."
+  },
+  {
+    "id": "fc_0037",
+    "unit": 1,
+    "term": "Substitutes",
+    "definition": "Goods that can replace each other; an increase in the price of one increases demand for the other."
+  },
+  {
+    "id": "fc_0038",
+    "unit": 1,
+    "term": "Normal Good",
+    "definition": "A good for which demand increases as consumer income increases."
+  },
+  {
+    "id": "fc_0039",
+    "unit": 1,
+    "term": "Inferior Good",
+    "definition": "A good for which demand decreases as consumer income increases."
+  },
+  {
+    "id": "fc_0040",
+    "unit": 2,
+    "term": "Gross Domestic Product (GDP)",
+    "definition": "The total market value of all final goods and services produced within a country in a given period."
+  },
+  {
+    "id": "fc_0041",
+    "unit": 2,
+    "term": "Nominal GDP",
+    "definition": "GDP measured at current market prices without adjusting for inflation."
+  },
+  {
+    "id": "fc_0042",
+    "unit": 2,
+    "term": "Real GDP",
+    "definition": "GDP adjusted for inflation using a base year's price level."
+  },
+  {
+    "id": "fc_0043",
+    "unit": 2,
+    "term": "GDP Deflator",
+    "definition": "A price index that measures the overall level of prices of all goods included in GDP."
+  },
+  {
+    "id": "fc_0044",
+    "unit": 2,
+    "term": "Consumer Price Index (CPI)",
+    "definition": "An index measuring the average change in prices paid by urban consumers for a basket of goods."
+  },
+  {
+    "id": "fc_0045",
+    "unit": 2,
+    "term": "Inflation",
+    "definition": "A sustained increase in the general price level of goods and services over time."
+  },
+  {
+    "id": "fc_0046",
+    "unit": 2,
+    "term": "Deflation",
+    "definition": "A sustained decrease in the general price level."
+  },
+  {
+    "id": "fc_0047",
+    "unit": 2,
+    "term": "Disinflation",
+    "definition": "A reduction in the rate of inflation; prices are still rising but at a slower rate."
+  },
+  {
+    "id": "fc_0048",
+    "unit": 2,
+    "term": "Hyperinflation",
+    "definition": "Extremely rapid and out-of-control inflation, often exceeding 50% per month."
+  },
+  {
+    "id": "fc_0049",
+    "unit": 2,
+    "term": "Unemployment Rate",
+    "definition": "The percentage of the labor force that is jobless and actively seeking employment."
+  },
+  {
+    "id": "fc_0050",
+    "unit": 2,
+    "term": "Labor Force",
+    "definition": "All individuals who are employed or actively seeking work."
+  },
+  {
+    "id": "fc_0051",
+    "unit": 2,
+    "term": "Frictional Unemployment",
+    "definition": "Short-term unemployment due to workers transitioning between jobs."
+  },
+  {
+    "id": "fc_0052",
+    "unit": 2,
+    "term": "Structural Unemployment",
+    "definition": "Unemployment caused by a mismatch between workers' skills and available jobs."
+  },
+  {
+    "id": "fc_0053",
+    "unit": 2,
+    "term": "Cyclical Unemployment",
+    "definition": "Unemployment resulting from downturns in the business cycle."
+  },
+  {
+    "id": "fc_0054",
+    "unit": 2,
+    "term": "Natural Rate of Unemployment",
+    "definition": "The unemployment rate when the economy is at full employment (frictional + structural)."
+  },
+  {
+    "id": "fc_0055",
+    "unit": 2,
+    "term": "Full Employment",
+    "definition": "The level of employment at which there is no cyclical unemployment."
+  },
+  {
+    "id": "fc_0056",
+    "unit": 2,
+    "term": "Discouraged Workers",
+    "definition": "People who have stopped looking for work because they believe no suitable jobs are available."
+  },
+  {
+    "id": "fc_0057",
+    "unit": 2,
+    "term": "Underemployment",
+    "definition": "Workers who are employed part-time but desire full-time work or are overqualified for their job."
+  },
+  {
+    "id": "fc_0058",
+    "unit": 2,
+    "term": "Business Cycle",
+    "definition": "Recurring fluctuations in economic activity consisting of expansion, peak, contraction, and trough."
+  },
+  {
+    "id": "fc_0059",
+    "unit": 2,
+    "term": "Recession",
+    "definition": "A significant decline in economic activity typically defined as two consecutive quarters of declining real GDP."
+  },
+  {
+    "id": "fc_0060",
+    "unit": 2,
+    "term": "Expansion",
+    "definition": "A phase of the business cycle characterized by rising real GDP and falling unemployment."
+  },
+  {
+    "id": "fc_0061",
+    "unit": 2,
+    "term": "Peak",
+    "definition": "The highest point of economic activity before a contraction begins."
+  },
+  {
+    "id": "fc_0062",
+    "unit": 2,
+    "term": "Trough",
+    "definition": "The lowest point of economic activity before a recovery begins."
+  },
+  {
+    "id": "fc_0063",
+    "unit": 2,
+    "term": "Leading Indicators",
+    "definition": "Economic variables that tend to change before the overall economy changes direction."
+  },
+  {
+    "id": "fc_0064",
+    "unit": 2,
+    "term": "Lagging Indicators",
+    "definition": "Economic variables that change after the overall economy has begun a new trend."
+  },
+  {
+    "id": "fc_0065",
+    "unit": 2,
+    "term": "Real Interest Rate",
+    "definition": "The nominal interest rate adjusted for inflation (nominal rate minus inflation rate)."
+  },
+  {
+    "id": "fc_0066",
+    "unit": 2,
+    "term": "Nominal Interest Rate",
+    "definition": "The stated interest rate before adjusting for inflation."
+  },
+  {
+    "id": "fc_0067",
+    "unit": 2,
+    "term": "Fisher Effect",
+    "definition": "The theory that the nominal interest rate equals the real interest rate plus expected inflation."
+  },
+  {
+    "id": "fc_0068",
+    "unit": 2,
+    "term": "Cost-Push Inflation",
+    "definition": "Inflation caused by increases in the cost of production (e.g., wages, raw materials)."
+  },
+  {
+    "id": "fc_0069",
+    "unit": 2,
+    "term": "Demand-Pull Inflation",
+    "definition": "Inflation caused by aggregate demand growing faster than aggregate supply."
+  },
+  {
+    "id": "fc_0070",
+    "unit": 2,
+    "term": "Stagflation",
+    "definition": "A combination of stagnant economic growth, high unemployment, and high inflation."
+  },
+  {
+    "id": "fc_0071",
+    "unit": 2,
+    "term": "Labor Force Participation Rate",
+    "definition": "The percentage of the working-age population that is in the labor force."
+  },
+  {
+    "id": "fc_0072",
+    "unit": 2,
+    "term": "GNP (Gross National Product)",
+    "definition": "The market value of all final goods produced by a country's citizens regardless of location."
+  },
+  {
+    "id": "fc_0073",
+    "unit": 2,
+    "term": "Net Exports",
+    "definition": "Exports minus imports; a component of GDP."
+  },
+  {
+    "id": "fc_0074",
+    "unit": 3,
+    "term": "Aggregate Demand (AD)",
+    "definition": "The total quantity of goods and services demanded across all price levels in an economy."
+  },
+  {
+    "id": "fc_0075",
+    "unit": 3,
+    "term": "Aggregate Supply (AS)",
+    "definition": "The total quantity of goods and services supplied at various price levels."
+  },
+  {
+    "id": "fc_0076",
+    "unit": 3,
+    "term": "Short-Run Aggregate Supply (SRAS)",
+    "definition": "The upward-sloping AS curve reflecting sticky wages and prices in the short run."
+  },
+  {
+    "id": "fc_0077",
+    "unit": 3,
+    "term": "Long-Run Aggregate Supply (LRAS)",
+    "definition": "The vertical AS curve at potential GDP, reflecting flexible prices and full employment."
+  },
+  {
+    "id": "fc_0078",
+    "unit": 3,
+    "term": "Wealth Effect",
+    "definition": "As the price level falls, real wealth increases, boosting consumption and AD."
+  },
+  {
+    "id": "fc_0079",
+    "unit": 3,
+    "term": "Interest Rate Effect",
+    "definition": "As the price level falls, money demand falls, lowering interest rates and boosting investment."
+  },
+  {
+    "id": "fc_0080",
+    "unit": 3,
+    "term": "Exchange Rate Effect",
+    "definition": "As the domestic price level falls, domestic goods become cheaper abroad, increasing net exports."
+  },
+  {
+    "id": "fc_0081",
+    "unit": 3,
+    "term": "Recessionary Gap",
+    "definition": "When actual GDP is below potential GDP, indicating unemployment above the natural rate."
+  },
+  {
+    "id": "fc_0082",
+    "unit": 3,
+    "term": "Inflationary Gap",
+    "definition": "When actual GDP is above potential GDP, putting upward pressure on prices."
+  },
+  {
+    "id": "fc_0083",
+    "unit": 3,
+    "term": "Fiscal Policy",
+    "definition": "Government use of spending and taxation to influence the economy."
+  },
+  {
+    "id": "fc_0084",
+    "unit": 3,
+    "term": "Expansionary Fiscal Policy",
+    "definition": "Increasing government spending or decreasing taxes to boost aggregate demand."
+  },
+  {
+    "id": "fc_0085",
+    "unit": 3,
+    "term": "Contractionary Fiscal Policy",
+    "definition": "Decreasing government spending or increasing taxes to reduce aggregate demand."
+  },
+  {
+    "id": "fc_0086",
+    "unit": 3,
+    "term": "Spending Multiplier",
+    "definition": "The ratio of the change in GDP to the initial change in spending: 1/(1 \u2212 MPC)."
+  },
+  {
+    "id": "fc_0087",
+    "unit": 3,
+    "term": "Tax Multiplier",
+    "definition": "The ratio of the change in GDP to an initial change in taxes: \u2212MPC/(1 \u2212 MPC)."
+  },
+  {
+    "id": "fc_0088",
+    "unit": 3,
+    "term": "Marginal Propensity to Consume (MPC)",
+    "definition": "The fraction of additional income that is spent on consumption."
+  },
+  {
+    "id": "fc_0089",
+    "unit": 3,
+    "term": "Marginal Propensity to Save (MPS)",
+    "definition": "The fraction of additional income that is saved. MPS = 1 \u2212 MPC."
+  },
+  {
+    "id": "fc_0090",
+    "unit": 3,
+    "term": "Crowding Out",
+    "definition": "When government borrowing raises interest rates, reducing private investment."
+  },
+  {
+    "id": "fc_0091",
+    "unit": 3,
+    "term": "Automatic Stabilizers",
+    "definition": "Government policies that automatically adjust with economic conditions (e.g., progressive taxes, unemployment benefits)."
+  },
+  {
+    "id": "fc_0092",
+    "unit": 3,
+    "term": "Balanced Budget Multiplier",
+    "definition": "The multiplier effect when government spending and taxes increase by the same amount; equals 1."
+  },
+  {
+    "id": "fc_0093",
+    "unit": 3,
+    "term": "Potential GDP",
+    "definition": "The maximum sustainable level of output when all resources are fully employed."
+  },
+  {
+    "id": "fc_0094",
+    "unit": 3,
+    "term": "Self-Correcting Mechanism",
+    "definition": "The process by which wage and price adjustments return the economy to long-run equilibrium."
+  },
+  {
+    "id": "fc_0095",
+    "unit": 3,
+    "term": "Sticky Wages",
+    "definition": "Wages that are slow to adjust to changes in economic conditions, especially downward."
+  },
+  {
+    "id": "fc_0096",
+    "unit": 4,
+    "term": "Money",
+    "definition": "Any asset that is widely accepted as a medium of exchange, unit of account, and store of value."
+  },
+  {
+    "id": "fc_0097",
+    "unit": 4,
+    "term": "M1 Money Supply",
+    "definition": "The most liquid money supply measure including currency, demand deposits, and traveler's checks."
+  },
+  {
+    "id": "fc_0098",
+    "unit": 4,
+    "term": "M2 Money Supply",
+    "definition": "M1 plus savings deposits, money market accounts, and small time deposits."
+  },
+  {
+    "id": "fc_0099",
+    "unit": 4,
+    "term": "Medium of Exchange",
+    "definition": "The primary function of money that allows it to be used to buy and sell goods and services."
+  },
+  {
+    "id": "fc_0100",
+    "unit": 4,
+    "term": "Unit of Account",
+    "definition": "A function of money providing a common standard for measuring the value of goods and services."
+  },
+  {
+    "id": "fc_0101",
+    "unit": 4,
+    "term": "Store of Value",
+    "definition": "A function of money that allows it to retain purchasing power over time."
+  },
+  {
+    "id": "fc_0102",
+    "unit": 4,
+    "term": "Federal Reserve (The Fed)",
+    "definition": "The central bank of the United States, responsible for monetary policy."
+  },
+  {
+    "id": "fc_0103",
+    "unit": 4,
+    "term": "Reserve Requirement",
+    "definition": "The minimum percentage of deposits that banks must hold as reserves."
+  },
+  {
+    "id": "fc_0104",
+    "unit": 4,
+    "term": "Discount Rate",
+    "definition": "The interest rate the Fed charges commercial banks for short-term loans."
+  },
+  {
+    "id": "fc_0105",
+    "unit": 4,
+    "term": "Federal Funds Rate",
+    "definition": "The interest rate banks charge each other for overnight loans of reserves."
+  },
+  {
+    "id": "fc_0106",
+    "unit": 4,
+    "term": "Open Market Operations",
+    "definition": "The buying and selling of government securities by the Fed to control the money supply."
+  },
+  {
+    "id": "fc_0107",
+    "unit": 4,
+    "term": "Money Multiplier",
+    "definition": "The maximum amount of money the banking system generates from each dollar of reserves: 1/reserve ratio."
+  },
+  {
+    "id": "fc_0108",
+    "unit": 4,
+    "term": "Required Reserves",
+    "definition": "The minimum amount of reserves a bank must hold against its deposits."
+  },
+  {
+    "id": "fc_0109",
+    "unit": 4,
+    "term": "Excess Reserves",
+    "definition": "Reserves held by a bank above the required amount."
+  },
+  {
+    "id": "fc_0110",
+    "unit": 4,
+    "term": "Fractional Reserve Banking",
+    "definition": "A system where banks keep only a fraction of deposits as reserves and lend the rest."
+  },
+  {
+    "id": "fc_0111",
+    "unit": 4,
+    "term": "Expansionary Monetary Policy",
+    "definition": "Fed actions that increase the money supply and lower interest rates to stimulate the economy."
+  },
+  {
+    "id": "fc_0112",
+    "unit": 4,
+    "term": "Contractionary Monetary Policy",
+    "definition": "Fed actions that decrease the money supply and raise interest rates to slow the economy."
+  },
+  {
+    "id": "fc_0113",
+    "unit": 4,
+    "term": "Quantity Theory of Money",
+    "definition": "The theory that MV = PQ, linking money supply to the price level."
+  },
+  {
+    "id": "fc_0114",
+    "unit": 4,
+    "term": "Velocity of Money",
+    "definition": "The average number of times a dollar is spent in purchasing final goods in a year."
+  },
+  {
+    "id": "fc_0115",
+    "unit": 4,
+    "term": "Liquidity Trap",
+    "definition": "A situation where interest rates are near zero and monetary policy becomes ineffective."
+  },
+  {
+    "id": "fc_0116",
+    "unit": 4,
+    "term": "Loanable Funds Market",
+    "definition": "The market where borrowers demand funds and savers supply funds, with the real interest rate as the price."
+  },
+  {
+    "id": "fc_0117",
+    "unit": 4,
+    "term": "Money Market",
+    "definition": "The market for short-term lending where the nominal interest rate equilibrates money supply and demand."
+  },
+  {
+    "id": "fc_0118",
+    "unit": 4,
+    "term": "Money Demand",
+    "definition": "The quantity of money people want to hold at various interest rates."
+  },
+  {
+    "id": "fc_0119",
+    "unit": 4,
+    "term": "Bond Prices and Interest Rates",
+    "definition": "Bond prices and interest rates have an inverse relationship."
+  },
+  {
+    "id": "fc_0120",
+    "unit": 4,
+    "term": "Fiat Money",
+    "definition": "Money that has value because the government declares it legal tender, not backed by a commodity."
+  },
+  {
+    "id": "fc_0121",
+    "unit": 4,
+    "term": "Commodity Money",
+    "definition": "Money that has intrinsic value, such as gold or silver coins."
+  },
+  {
+    "id": "fc_0122",
+    "unit": 5,
+    "term": "Short-Run Phillips Curve (SRPC)",
+    "definition": "Shows a negative relationship between inflation and unemployment in the short run."
+  },
+  {
+    "id": "fc_0123",
+    "unit": 5,
+    "term": "Long-Run Phillips Curve (LRPC)",
+    "definition": "A vertical line at the natural rate of unemployment showing no long-run trade-off."
+  },
+  {
+    "id": "fc_0124",
+    "unit": 5,
+    "term": "Inflation Expectations",
+    "definition": "What workers and firms anticipate the future inflation rate to be, which can shift the SRPC."
+  },
+  {
+    "id": "fc_0125",
+    "unit": 5,
+    "term": "Adaptive Expectations",
+    "definition": "The theory that people base their expectations of future inflation on recent past inflation."
+  },
+  {
+    "id": "fc_0126",
+    "unit": 5,
+    "term": "Rational Expectations",
+    "definition": "The theory that people use all available information to accurately forecast future inflation."
+  },
+  {
+    "id": "fc_0127",
+    "unit": 5,
+    "term": "Supply Shock",
+    "definition": "An unexpected event that shifts the SRAS curve, such as a sudden change in energy prices."
+  },
+  {
+    "id": "fc_0128",
+    "unit": 5,
+    "term": "Economic Growth",
+    "definition": "An increase in an economy's ability to produce goods and services over time."
+  },
+  {
+    "id": "fc_0129",
+    "unit": 5,
+    "term": "Productivity",
+    "definition": "The amount of output produced per unit of input, a key driver of economic growth."
+  },
+  {
+    "id": "fc_0130",
+    "unit": 5,
+    "term": "Human Capital",
+    "definition": "The knowledge, skills, and abilities that workers acquire through education and training."
+  },
+  {
+    "id": "fc_0131",
+    "unit": 5,
+    "term": "Physical Capital",
+    "definition": "Manufactured goods used to produce other goods and services (machinery, equipment, infrastructure)."
+  },
+  {
+    "id": "fc_0132",
+    "unit": 5,
+    "term": "Budget Deficit",
+    "definition": "When government spending exceeds tax revenue in a given fiscal year."
+  },
+  {
+    "id": "fc_0133",
+    "unit": 5,
+    "term": "Budget Surplus",
+    "definition": "When tax revenue exceeds government spending in a given fiscal year."
+  },
+  {
+    "id": "fc_0134",
+    "unit": 5,
+    "term": "National Debt",
+    "definition": "The total accumulation of past government budget deficits minus surpluses."
+  },
+  {
+    "id": "fc_0135",
+    "unit": 5,
+    "term": "Ricardian Equivalence",
+    "definition": "The hypothesis that consumers anticipate future taxes to pay for deficits, offsetting fiscal stimulus."
+  },
+  {
+    "id": "fc_0136",
+    "unit": 5,
+    "term": "Laffer Curve",
+    "definition": "A graph showing the relationship between tax rates and total tax revenue."
+  },
+  {
+    "id": "fc_0137",
+    "unit": 5,
+    "term": "Supply-Side Economics",
+    "definition": "Policies aimed at increasing aggregate supply through tax cuts, deregulation, and investment incentives."
+  },
+  {
+    "id": "fc_0138",
+    "unit": 5,
+    "term": "Per-Worker Production Function",
+    "definition": "Shows the relationship between output per worker and capital per worker."
+  },
+  {
+    "id": "fc_0139",
+    "unit": 5,
+    "term": "Diminishing Marginal Returns to Capital",
+    "definition": "Each additional unit of capital yields a smaller increase in output when labor is fixed."
+  },
+  {
+    "id": "fc_0140",
+    "unit": 6,
+    "term": "Current Account",
+    "definition": "Records trade in goods and services, net income from abroad, and net transfers."
+  },
+  {
+    "id": "fc_0141",
+    "unit": 6,
+    "term": "Financial Account (Capital Account)",
+    "definition": "Records international purchases and sales of financial assets."
+  },
+  {
+    "id": "fc_0142",
+    "unit": 6,
+    "term": "Balance of Payments",
+    "definition": "A record of all economic transactions between residents of a country and the rest of the world."
+  },
+  {
+    "id": "fc_0143",
+    "unit": 6,
+    "term": "Trade Deficit",
+    "definition": "When a country's imports of goods and services exceed its exports."
+  },
+  {
+    "id": "fc_0144",
+    "unit": 6,
+    "term": "Trade Surplus",
+    "definition": "When a country's exports of goods and services exceed its imports."
+  },
+  {
+    "id": "fc_0145",
+    "unit": 6,
+    "term": "Exchange Rate",
+    "definition": "The price of one country's currency expressed in terms of another country's currency."
+  },
+  {
+    "id": "fc_0146",
+    "unit": 6,
+    "term": "Appreciation",
+    "definition": "An increase in the value of a currency relative to other currencies."
+  },
+  {
+    "id": "fc_0147",
+    "unit": 6,
+    "term": "Depreciation",
+    "definition": "A decrease in the value of a currency relative to other currencies."
+  },
+  {
+    "id": "fc_0148",
+    "unit": 6,
+    "term": "Flexible (Floating) Exchange Rate",
+    "definition": "An exchange rate determined by supply and demand in the foreign exchange market."
+  },
+  {
+    "id": "fc_0149",
+    "unit": 6,
+    "term": "Fixed Exchange Rate",
+    "definition": "An exchange rate that is set and maintained by the government or central bank."
+  },
+  {
+    "id": "fc_0150",
+    "unit": 6,
+    "term": "Purchasing Power Parity (PPP)",
+    "definition": "The theory that exchange rates adjust so identical goods cost the same in different countries."
+  },
+  {
+    "id": "fc_0151",
+    "unit": 6,
+    "term": "Tariff",
+    "definition": "A tax on imported goods that raises the domestic price and reduces imports."
+  },
+  {
+    "id": "fc_0152",
+    "unit": 6,
+    "term": "Quota",
+    "definition": "A government-imposed limit on the quantity of a good that can be imported."
+  },
+  {
+    "id": "fc_0153",
+    "unit": 6,
+    "term": "Net Capital Outflow",
+    "definition": "Domestic purchases of foreign assets minus foreign purchases of domestic assets."
+  },
+  {
+    "id": "fc_0154",
+    "unit": 6,
+    "term": "Foreign Exchange Market",
+    "definition": "The market where currencies are bought and sold and exchange rates are determined."
+  },
+  {
+    "id": "fc_0155",
+    "unit": 6,
+    "term": "Terms of Trade",
+    "definition": "The ratio at which two countries exchange goods, determined by their opportunity costs."
+  },
+  {
+    "id": "fc_0156",
+    "unit": 6,
+    "term": "Capital Inflow",
+    "definition": "Foreign funds invested in the domestic economy (e.g., foreigners buying domestic bonds)."
+  },
+  {
+    "id": "fc_0157",
+    "unit": 6,
+    "term": "Capital Outflow",
+    "definition": "Domestic funds invested in foreign economies."
+  },
+  {
+    "id": "fc_0158",
+    "unit": 6,
+    "term": "Twin Deficits",
+    "definition": "The simultaneous occurrence of a government budget deficit and a current account deficit."
+  },
+  {
+    "id": "fc_0159",
+    "unit": 6,
+    "term": "Infant Industry Argument",
+    "definition": "The claim that new industries need temporary trade protection to develop and compete."
+  },
+  {
+    "id": "fc_0160",
+    "unit": 6,
+    "term": "Embargo",
+    "definition": "A complete ban on trade with a particular country."
+  },
+  {
+    "id": "fc_0161",
+    "unit": 6,
+    "term": "Subsidy",
+    "definition": "A government payment to domestic producers to lower production costs and boost competitiveness."
+  },
+  {
+    "id": "fc_0162",
+    "unit": 6,
+    "term": "Dumping",
+    "definition": "Selling exports below production cost or below the domestic price to gain market share."
+  },
+  {
+    "id": "fc_0163",
+    "unit": 6,
+    "term": "World Trade Organization (WTO)",
+    "definition": "An international organization that establishes rules for global trade and resolves disputes."
+  },
+  {
+    "id": "fc_0164",
+    "unit": 6,
+    "term": "Free Trade Agreement",
+    "definition": "An agreement between countries to reduce or eliminate tariffs and trade barriers."
+  },
+    {
+      "id": "fc_0165",
+      "unit": 6,
+      "term": "Balance of Payments (BOP)",
+      "definition": "A summary of all economic transactions between a country's residents and the rest of the world over a period of time; it always balances to zero."
+    },
+    {
+      "id": "fc_0166",
+      "unit": 6,
+      "term": "Current Account",
+      "definition": "Records transactions involving the export and import of goods and services, net income from abroad, and unilateral transfers."
+    },
+    {
+      "id": "fc_0167",
+      "unit": 6,
+      "term": "Capital and Financial Account",
+      "definition": "Records international transactions involving the purchase or sale of financial assets and real assets (capital flows)."
+    },
+    {
+      "id": "fc_0168",
+      "unit": 6,
+      "term": "Trade Balance",
+      "definition": "The difference between a country's exports and imports of goods and services (part of the current account)."
+    },
+    {
+      "id": "fc_0169",
+      "unit": 6,
+      "term": "Trade Surplus",
+      "definition": "Occurs when exports of goods and services exceed imports (positive trade balance)."
+    },
+    {
+      "id": "fc_0170",
+      "unit": 6,
+      "term": "Trade Deficit",
+      "definition": "Occurs when imports of goods and services exceed exports (negative trade balance)."
+    },
+    {
+      "id": "fc_0171",
+      "unit": 6,
+      "term": "Absolute Advantage",
+      "definition": "The ability of a country to produce more of a good using the same amount of resources than another country."
+    },
+    {
+      "id": "fc_0172",
+      "unit": 6,
+      "term": "Comparative Advantage",
+      "definition": "The ability of a country to produce a good at a lower opportunity cost than another country."
+    },
+    {
+      "id": "fc_0173",
+      "unit": 6,
+      "term": "Exchange Rate",
+      "definition": "The price of one country's currency in terms of another country's currency."
+    },
+    {
+      "id": "fc_0174",
+      "unit": 6,
+      "term": "Appreciation",
+      "definition": "An increase in the value of a currency relative to another currency."
+    },
+    {
+      "id": "fc_0175",
+      "unit": 6,
+      "term": "Depreciation",
+      "definition": "A decrease in the value of a currency relative to another currency."
+    },
+    {
+      "id": "fc_0176",
+      "unit": 6,
+      "term": "Foreign Exchange Market",
+      "definition": "The market in which currencies of different countries are bought and sold."
+    },
+    {
+      "id": "fc_0177",
+      "unit": 6,
+      "term": "Demand for Currency",
+      "definition": "The desire to buy a currency to purchase that country's goods, services, or financial assets."
+    },
+    {
+      "id": "fc_0178",
+      "unit": 6,
+      "term": "Supply of Currency",
+      "definition": "The desire to sell a currency to buy foreign goods, services, or financial assets."
+    },
+    {
+      "id": "fc_0179",
+      "unit": 6,
+      "term": "Floating Exchange Rate",
+      "definition": "An exchange rate determined by the supply and demand for the currency in the foreign exchange market."
+    },
+    {
+      "id": "fc_0180",
+      "unit": 6,
+      "term": "Fixed Exchange Rate",
+      "definition": "An exchange rate that is set and maintained by a country's central bank or government."
+    },
+    {
+      "id": "fc_0181",
+      "unit": 6,
+      "term": "Net Capital Inflow",
+      "definition": "Occurs when foreigners buy more domestic assets than domestic residents buy foreign assets."
+    },
+    {
+      "id": "fc_0182",
+      "unit": 6,
+      "term": "Net Capital Outflow",
+      "definition": "Occurs when domestic residents buy more foreign assets than foreigners buy domestic assets."
+    },
+    {
+      "id": "fc_0183",
+      "unit": 6,
+      "term": "Real Exchange Rate",
+      "definition": "The nominal exchange rate adjusted for differences in price levels between countries."
+    },
+    {
+      "id": "fc_0184",
+      "unit": 6,
+      "term": "Nominal Exchange Rate",
+      "definition": "The rate at which one currency trades for another without adjustment for price levels."
+    },
+    {
+      "id": "fc_0185",
+      "unit": 6,
+      "term": "Tariff",
+      "definition": "A tax imposed on imported goods."
+    },
+    {
+      "id": "fc_0186",
+      "unit": 6,
+      "term": "Quota",
+      "definition": "A limit on the quantity of a good that can be imported."
+    },
+    {
+      "id": "fc_0187",
+      "unit": 6,
+      "term": "Protectionism",
+      "definition": "Government policies that restrict international trade to protect domestic industries."
+    },
+    {
+      "id": "fc_0188",
+      "unit": 6,
+      "term": "Balance on Goods",
+      "definition": "Exports of goods minus imports of goods (merchandise trade balance)."
+    },
+    {
+      "id": "fc_0189",
+      "unit": 6,
+      "term": "Balance on Services",
+      "definition": "Exports of services minus imports of services."
+    },
+    {
+      "id": "fc_0190",
+      "unit": 6,
+      "term": "Net Unilateral Transfers",
+      "definition": "Gifts or grants from one country to another without expectation of repayment."
+    },
+    {
+      "id": "fc_0191",
+      "unit": 6,
+      "term": "Net Income from Abroad",
+      "definition": "Income earned by domestic residents from foreign investments minus income earned by foreigners from domestic investments."
+    },
+    {
+      "id": "fc_0192",
+      "unit": 6,
+      "term": "Official Reserves",
+      "definition": "Foreign currency holdings by a central bank used to intervene in the foreign exchange market."
+    },
+    {
+      "id": "fc_0193",
+      "unit": 6,
+      "term": "Capital Inflow",
+      "definition": "Foreigners purchasing domestic assets, which increases the supply of foreign currency."
+    },
+    {
+      "id": "fc_0194",
+      "unit": 6,
+      "term": "Capital Outflow",
+      "definition": "Domestic residents purchasing foreign assets, which increases the supply of domestic currency."
+    },
+    {
+      "id": "fc_0195",
+      "unit": 6,
+      "term": "Interest Rate Differential",
+      "definition": "The difference in real interest rates between two countries that drives international capital flows."
+    },
+    {
+      "id": "fc_0196",
+      "unit": 6,
+      "term": "Expansionary Monetary Policy Effect on Exchange Rate",
+      "definition": "Lowers domestic interest rates, leading to currency depreciation."
+    },
+    {
+      "id": "fc_0197",
+      "unit": 6,
+      "term": "Contractionary Monetary Policy Effect on Exchange Rate",
+      "definition": "Raises domestic interest rates, leading to currency appreciation."
+    },
+    {
+      "id": "fc_0198",
+      "unit": 6,
+      "term": "Expansionary Fiscal Policy Effect on Exchange Rate",
+      "definition": "Raises domestic interest rates through crowding out, leading to currency appreciation."
+    },
+    {
+      "id": "fc_0199",
+      "unit": 6,
+      "term": "Depreciation and Net Exports",
+      "definition": "Currency depreciation makes exports cheaper and imports more expensive, increasing net exports."
+    },
+    {
+      "id": "fc_0200",
+      "unit": 6,
+      "term": "Appreciation and Net Exports",
+      "definition": "Currency appreciation makes exports more expensive and imports cheaper, decreasing net exports."
+    },
+    {
+      "id": "fc_0201",
+      "unit": 6,
+      "term": "Foreign Exchange Intervention",
+      "definition": "Central bank actions to buy or sell currencies to influence the exchange rate."
+    },
+    {
+      "id": "fc_0202",
+      "unit": 6,
+      "term": "Currency Peg",
+      "definition": "When a country fixes its exchange rate to another currency or a basket of currencies."
+    },
+    {
+      "id": "fc_0203",
+      "unit": 6,
+      "term": "Dumping",
+      "definition": "Selling a good in a foreign market at a price below the cost of production."
+    },
+    {
+      "id": "fc_0204",
+      "unit": 6,
+      "term": "Infant Industry Argument",
+      "definition": "Protectionist argument that new domestic industries need temporary protection from foreign competition."
+    },
+    {
+      "id": "fc_0205",
+      "unit": 6,
+      "term": "National Security Argument for Protection",
+      "definition": "Argument that certain industries (e.g., steel, defense) should be protected for national security reasons."
+    },
+    {
+      "id": "fc_0206",
+      "unit": 6,
+      "term": "Terms of Trade",
+      "definition": "The ratio of a country's export prices to its import prices."
+    },
+    {
+      "id": "fc_0207",
+      "unit": 6,
+      "term": "Mutually Beneficial Trade",
+      "definition": "Trade based on comparative advantage that allows both countries to consume beyond their production possibilities."
+    },
+    {
+      "id": "fc_0208",
+      "unit": 6,
+      "term": "Specialization",
+      "definition": "When countries focus production on goods in which they have a comparative advantage."
+    },
+    {
+      "id": "fc_0209",
+      "unit": 6,
+      "term": "Current Account Deficit",
+      "definition": "When the current account balance is negative, often financed by a capital account surplus."
+    },
+    {
+      "id": "fc_0210",
+      "unit": 6,
+      "term": "Current Account Surplus",
+      "definition": "When the current account balance is positive."
+    },
+    {
+      "id": "fc_0211",
+      "unit": 1,
+      "term": "Opportunity Cost in Trade",
+      "definition": "The value of the next-best alternative forgone when a country specializes and trades."
+    },
+    {
+      "id": "fc_0212",
+      "unit": 6,
+      "term": "Flexible Exchange Rate System",
+      "definition": "Exchange rates determined purely by market forces without government intervention."
+    },
+    {
+      "id": "fc_0213",
+      "unit": 6,
+      "term": "Managed Float",
+      "definition": "A floating exchange rate system with occasional central bank intervention."
+    },
+    {
+      "id": "fc_0214",
+      "unit": 6,
+      "term": "Purchasing Power Parity (PPP)",
+      "definition": "Theory that exchange rates should adjust so that identical goods cost the same in different countries."
+    },
+    {
+      "id": "fc_0215",
+      "unit": 6,
+      "term": "Speculation in FX Market",
+      "definition": "Buying or selling currencies in anticipation of future exchange rate changes."
+    },
+    {
+      "id": "fc_0216",
+      "unit": 6,
+      "term": "Hot Money Flows",
+      "definition": "Short-term capital movements driven by interest rate differences or expected currency changes."
+    },
+    {
+      "id": "fc_0217",
+      "unit": 6,
+      "term": "Twin Deficits",
+      "definition": "The simultaneous occurrence of a budget deficit and a trade (current account) deficit."
+    },
+    {
+      "id": "fc_0218",
+      "unit": 6,
+      "term": "Crowding Out in Open Economy",
+      "definition": "Expansionary fiscal policy raises interest rates, attracting capital inflow and appreciating the currency, which reduces net exports."
+    },
+    {
+      "id": "fc_0219",
+      "unit": 6,
+      "term": "Monetary Policy Transmission in Open Economy",
+      "definition": "Changes in money supply affect interest rates, exchange rates, net exports, and aggregate demand."
+    },
+    {
+      "id": "fc_0220",
+      "unit": 6,
+      "term": "Net Exports (Xn)",
+      "definition": "Exports minus imports; a component of aggregate demand affected by exchange rates."
+    },
+    {
+      "id": "fc_0221",
+      "unit": 3,
+      "term": "Aggregate Demand Shift from Net Exports",
+      "definition": "An increase in net exports shifts AD right; a decrease shifts AD left."
+    },
+    {
+      "id": "fc_0222",
+      "unit": 6,
+      "term": "J-Curve Effect",
+      "definition": "After currency depreciation, the trade balance may initially worsen before improving."
+    },
+    {
+      "id": "fc_0223",
+      "unit": 6,
+      "term": "Marshall-Lerner Condition",
+      "definition": "The condition under which currency depreciation improves the trade balance (sum of elasticities > 1)."
+    },
+    {
+      "id": "fc_0224",
+      "unit": 6,
+      "term": "Balance of Payments Equilibrium",
+      "definition": "When the current account plus capital and financial account sum to zero."
+    },
+    {
+      "id": "fc_0225",
+      "unit": 6,
+      "term": "Official Settlements Balance",
+      "definition": "Measures changes in official reserves needed to balance the BOP."
+    },
+    {
+      "id": "fc_0226",
+      "unit": 6,
+      "term": "Portfolio Investment",
+      "definition": "Purchase of foreign stocks and bonds (part of financial account)."
+    },
+    {
+      "id": "fc_0227",
+      "unit": 6,
+      "term": "Foreign Direct Investment (FDI)",
+      "definition": "Investment in physical capital or businesses abroad for long-term control."
+    },
+    {
+      "id": "fc_0228",
+      "unit": 6,
+      "term": "Remittances",
+      "definition": "Money sent by workers abroad to their home countries (unilateral transfer in current account)."
+    },
+    {
+      "id": "fc_0229",
+      "unit": 6,
+      "term": "Factor Income",
+      "definition": "Income earned from abroad on factors of production (wages, interest, profits)."
+    },
+    {
+      "id": "fc_0230",
+      "unit": 6,
+      "term": "Currency Reserve Currency",
+      "definition": "A currency widely held by central banks as part of official reserves (e.g., U.S. dollar)."
+    },
+    {
+      "id": "fc_0231",
+      "unit": 6,
+      "term": "Devaluation",
+      "definition": "A deliberate decrease in the value of a currency under a fixed exchange rate system."
+    },
+    {
+      "id": "fc_0232",
+      "unit": 6,
+      "term": "Revaluation",
+      "definition": "A deliberate increase in the value of a currency under a fixed exchange rate system."
+    },
+    {
+      "id": "fc_0233",
+      "unit": 6,
+      "term": "Exchange Rate Risk",
+      "definition": "The risk that changes in exchange rates will affect the value of international transactions."
+    },
+    {
+      "id": "fc_0234",
+      "unit": 6,
+      "term": "Hedging",
+      "definition": "Using financial instruments to reduce exchange rate risk."
+    },
+    {
+      "id": "fc_0235",
+      "unit": 6,
+      "term": "Carry Trade",
+      "definition": "Borrowing in a low-interest-rate currency to invest in a high-interest-rate currency."
+    },
+    {
+      "id": "fc_0236",
+      "unit": 5,
+      "term": "Long-Run Phillips Curve and Open Economy",
+      "definition": "Vertical at natural rate of unemployment; inflation expectations and exchange rates adjust in the long run."
+    },
+    {
+      "id": "fc_0237",
+      "unit": 6,
+      "term": "Import Substitution",
+      "definition": "A development strategy using protectionism to encourage domestic production of imported goods."
+    },
+    {
+      "id": "fc_0238",
+      "unit": 6,
+      "term": "Export Promotion",
+      "definition": "Government policies designed to encourage exports and integration into global markets."
+    },
+    {
+      "id": "fc_0239",
+      "unit": 6,
+      "term": "Globalization",
+      "definition": "Increasing interconnectedness of economies through trade, capital flows, and technology."
+    },
+    {
+      "id": "fc_0240",
+      "unit": 6,
+      "term": "Offshoring",
+      "definition": "Relocating production processes to another country to reduce costs."
+    },
+    {
+      "id": "fc_0241",
+      "unit": 6,
+      "term": "Outsourcing",
+      "definition": "Contracting out business processes or services to foreign providers."
+    },
+    {
+      "id": "fc_0242",
+      "unit": 6,
+      "term": "Balance of Trade vs. Balance of Payments",
+      "definition": "Trade balance is only goods/services; BOP includes all transactions and always sums to zero."
+    },
+    {
+      "id": "fc_0243",
+      "unit": 6,
+      "term": "Autarky",
+      "definition": "A situation of no international trade (self-sufficiency)."
+    },
+    {
+      "id": "fc_0244",
+      "unit": 6,
+      "term": "Gains from Trade",
+      "definition": "Increased consumption possibilities from specialization according to comparative advantage."
+    },
+    {
+      "id": "fc_0245",
+      "unit": 6,
+      "term": "World Price",
+      "definition": "The price of a good in the global market; domestic price adjusts toward it with free trade."
+    },
+    {
+      "id": "fc_0246",
+      "unit": 6,
+      "term": "Import Quota Effects",
+      "definition": "Raises domestic price, reduces quantity imported, creates deadweight loss."
+    },
+    {
+      "id": "fc_0247",
+      "unit": 6,
+      "term": "Tariff Effects",
+      "definition": "Raises domestic price, generates government revenue, reduces imports and creates deadweight loss."
+    },
+    {
+      "id": "fc_0248",
+      "unit": 6,
+      "term": "Voluntary Export Restraint (VER)",
+      "definition": "A quota imposed by the exporting country at the request of the importing country."
+    },
+    {
+      "id": "fc_0249",
+      "unit": 6,
+      "term": "Anti-Dumping Duties",
+      "definition": "Tariffs imposed to counteract foreign firms selling below fair value."
+    },
+    {
+      "id": "fc_0250",
+      "unit": 6,
+      "term": "Countervailing Duties",
+      "definition": "Tariffs imposed to offset foreign government subsidies."
+    },
+    {
+      "id": "fc_0251",
+      "unit": 6,
+      "term": "Most-Favored-Nation (MFN) Status",
+      "definition": "A trade agreement requiring a country to extend the same low tariffs to all WTO members."
+    },
+    {
+      "id": "fc_0252",
+      "unit": 6,
+      "term": "Regional Trade Agreement",
+      "definition": "An agreement among a group of countries to reduce trade barriers among themselves."
+    },
+    {
+      "id": "fc_0253",
+      "unit": 6,
+      "term": "Customs Union",
+      "definition": "A free trade area with a common external tariff against non-members."
+    },
+    {
+      "id": "fc_0254",
+      "unit": 6,
+      "term": "Common Market",
+      "definition": "A customs union that also allows free movement of labor and capital."
+    },
+    {
+      "id": "fc_0255",
+      "unit": 6,
+      "term": "Economic Union",
+      "definition": "A common market with coordinated economic policies and a common currency."
+    },
+    {
+      "id": "fc_0256",
+      "unit": 6,
+      "term": "Currency Union",
+      "definition": "Multiple countries sharing a single currency (e.g., Eurozone)."
+    },
+    {
+      "id": "fc_0257",
+      "unit": 6,
+      "term": "Sterilized Intervention",
+      "definition": "Central bank FX intervention offset by domestic open market operations to keep money supply unchanged."
+    },
+    {
+      "id": "fc_0258",
+      "unit": 6,
+      "term": "Unsterilized Intervention",
+      "definition": "Central bank FX intervention that changes the domestic money supply."
+    },
+    {
+      "id": "fc_0259",
+      "unit": 6,
+      "term": "Covered Interest Rate Parity",
+      "definition": "Condition where interest rate differential equals the forward premium or discount."
+    },
+    {
+      "id": "fc_0260",
+      "unit": 6,
+      "term": "Uncovered Interest Rate Parity",
+      "definition": "Expected change in exchange rate equals interest rate differential."
+    },
+    {
+      "id": "fc_0261",
+      "unit": 6,
+      "term": "Big Mac Index",
+      "definition": "A lighthearted PPP measure comparing the price of a Big Mac across countries."
+    },
+    {
+      "id": "fc_0262",
+      "unit": 6,
+      "term": "Dutch Disease",
+      "definition": "When a resource boom causes currency appreciation and hurts other export sectors."
+    },
+    {
+      "id": "fc_0263",
+      "unit": 6,
+      "term": "Resource Curse",
+      "definition": "Paradox where countries rich in natural resources experience slower economic growth."
+    },
+    {
+      "id": "fc_0264",
+      "unit": 6,
+      "term": "Sovereign Wealth Fund",
+      "definition": "State-owned investment funds that manage surplus revenues from resources or trade."
+    },
+      {
+        "id": "fc_0265",
+        "unit": 6,
+        "term": "Balance of Payments on Goods and Services",
+        "definition": "The difference between the value of a country's exports and imports of goods and services."
+      },
+      {
+        "id": "fc_0266",
+        "unit": 6,
+        "term": "Financial Account Surplus",
+        "definition": "When capital inflows exceed capital outflows (more foreign purchases of domestic assets than domestic purchases of foreign assets)."
+      },
+      {
+        "id": "fc_0267",
+        "unit": 6,
+        "term": "Financial Account Deficit",
+        "definition": "When capital outflows exceed capital inflows."
+      },
+      {
+        "id": "fc_0268",
+        "unit": 6,
+        "term": "Current Account + Financial Account",
+        "definition": "Always equals zero in the balance of payments; a current account deficit is balanced by a financial account surplus."
+      },
+      {
+        "id": "fc_0269",
+        "unit": 6,
+        "term": "Net International Transfers",
+        "definition": "Unilateral transfers such as foreign aid or remittances between countries."
+      },
+      {
+        "id": "fc_0270",
+        "unit": 6,
+        "term": "Factor Income in Current Account",
+        "definition": "Income payments (wages, interest, dividends, profits) received from abroad minus payments made to foreigners."
+      },
+      {
+        "id": "fc_0271",
+        "unit": 6,
+        "term": "Real Interest Rate and Capital Flows",
+        "definition": "Higher domestic real interest rates attract foreign capital inflows; lower rates cause capital outflows."
+      },
+      {
+        "id": "fc_0272",
+        "unit": 6,
+        "term": "Capital Mobility",
+        "definition": "The ease with which financial capital moves across international borders in response to interest rate differences."
+      },
+      {
+        "id": "fc_0273",
+        "unit": 6,
+        "term": "Effect of Higher Real Interest Rates",
+        "definition": "Attracts net capital inflow, appreciates the domestic currency, and reduces net exports."
+      },
+      {
+        "id": "fc_0274",
+        "unit": 6,
+        "term": "Foreign Exchange Market Equilibrium",
+        "definition": "Occurs where the quantity of currency demanded equals the quantity supplied."
+      },
+      {
+        "id": "fc_0275",
+        "unit": 6,
+        "term": "Shift in Demand for Currency",
+        "definition": "Caused by changes in relative interest rates, income levels, inflation, or preferences for domestic goods."
+      },
+      {
+        "id": "fc_0276",
+        "unit": 6,
+        "term": "Shift in Supply of Currency",
+        "definition": "Caused by domestic residents wanting to buy more foreign goods, assets, or travel abroad."
+      },
+      {
+        "id": "fc_0277",
+        "unit": 6,
+        "term": "Expansionary Fiscal Policy in Open Economy",
+        "definition": "Increases budget deficit → higher interest rates → capital inflow → currency appreciation → lower net exports (partial crowding out)."
+      },
+      {
+        "id": "fc_0278",
+        "unit": 6,
+        "term": "Contractionary Fiscal Policy in Open Economy",
+        "definition": "Decreases interest rates → capital outflow → currency depreciation → higher net exports."
+      },
+      {
+        "id": "fc_0279",
+        "unit": 6,
+        "term": "Expansionary Monetary Policy in Open Economy",
+        "definition": "Lowers interest rates → capital outflow → currency depreciation → higher net exports (amplifies effect on AD)."
+      },
+      {
+        "id": "fc_0280",
+        "unit": 6,
+        "term": "Contractionary Monetary Policy in Open Economy",
+        "definition": "Raises interest rates → capital inflow → currency appreciation → lower net exports."
+      },
+      {
+        "id": "fc_0281",
+        "unit": 6,
+        "term": "Net Exports and Aggregate Demand",
+        "definition": "An increase in net exports shifts the AD curve right; a decrease shifts it left."
+      },
+      {
+        "id": "fc_0282",
+        "unit": 6,
+        "term": "Exchange Rate and Price Level",
+        "definition": "A depreciating currency raises the domestic price of imports, contributing to inflation."
+      },
+      {
+        "id": "fc_0283",
+        "unit": 6,
+        "term": "Appreciation and Domestic Consumers",
+        "definition": "Makes foreign goods cheaper, increasing imports and benefiting consumers."
+      },
+      {
+        "id": "fc_0284",
+        "unit": 6,
+        "term": "Depreciation and Domestic Producers",
+        "definition": "Makes exports cheaper and imports more expensive, helping exporters but hurting import-competing industries."
+      },
+      {
+        "id": "fc_0285",
+        "unit": 6,
+        "term": "Trade Restrictions and Deadweight Loss",
+        "definition": "Tariffs and quotas create inefficiency by preventing mutually beneficial trades."
+      },
+      {
+        "id": "fc_0286",
+        "unit": 6,
+        "term": "Tariff Revenue",
+        "definition": "Government gains revenue equal to the tariff rate times the quantity of imports after the tariff."
+      },
+      {
+        "id": "fc_0287",
+        "unit": 6,
+        "term": "Quota Rents",
+        "definition": "Extra profit earned by foreign producers or importers who receive the right to sell under a quota."
+      },
+      {
+        "id": "fc_0288",
+        "unit": 6,
+        "term": "Producer Surplus with Tariff",
+        "definition": "Increases for domestic producers because the domestic price rises."
+      },
+      {
+        "id": "fc_0289",
+        "unit": 6,
+        "term": "Consumer Surplus with Tariff",
+        "definition": "Decreases because consumers pay a higher price and buy less."
+      },
+      {
+        "id": "fc_0290",
+        "unit": 6,
+        "term": "Effects of Free Trade on Domestic Market",
+        "definition": "Domestic price moves toward world price; surplus increases overall (gains from trade)."
+      },
+      {
+        "id": "fc_0291",
+        "unit": 6,
+        "term": "Importing Country with Free Trade",
+        "definition": "Consumes more than it produces; gains consumer surplus but loses some producer surplus."
+      },
+      {
+        "id": "fc_0292",
+        "unit": 6,
+        "term": "Exporting Country with Free Trade",
+        "definition": "Produces more than it consumes; gains producer surplus but loses some consumer surplus."
+      },
+      {
+        "id": "fc_0293",
+        "unit": 6,
+        "term": "World Price Below Domestic Price",
+        "definition": "The country imports the good under free trade."
+      },
+      {
+        "id": "fc_0294",
+        "unit": 6,
+        "term": "World Price Above Domestic Price",
+        "definition": "The country exports the good under free trade."
+      },
+      {
+        "id": "fc_0295",
+        "unit": 6,
+        "term": "Trade War",
+        "definition": "A situation in which countries retaliate against each other's trade barriers, often reducing overall trade."
+      },
+      {
+        "id": "fc_0296",
+        "unit": 6,
+        "term": "Reciprocal Trade Agreements",
+        "definition": "Agreements in which countries lower trade barriers in exchange for similar concessions from trading partners."
+      },
+      {
+        "id": "fc_0297",
+        "unit": 6,
+        "term": "WTO Dispute Settlement",
+        "definition": "Process by which the World Trade Organization resolves trade disagreements between member countries."
+      },
+      {
+        "id": "fc_0298",
+        "unit": 6,
+        "term": "Currency Devaluation Effects",
+        "definition": "Makes exports cheaper and imports more expensive, improving the trade balance under fixed rates."
+      },
+      {
+        "id": "fc_0299",
+        "unit": 6,
+        "term": "Speculative Attack",
+        "definition": "When investors rapidly sell a currency expecting devaluation, pressuring a fixed exchange rate."
+      },
+      {
+        "id": "fc_0300",
+        "unit": 6,
+        "term": "Impossible Trinity",
+        "definition": "A country cannot simultaneously have a fixed exchange rate, free capital mobility, and independent monetary policy."
+      },
+      {
+        "id": "fc_0301",
+        "unit": 6,
+        "term": "Purchasing Power Parity in Long Run",
+        "definition": "Exchange rates tend to adjust so that a basket of goods costs the same across countries."
+      },
+      {
+        "id": "fc_0302",
+        "unit": 6,
+        "term": "Interest Rate Parity",
+        "definition": "The difference in interest rates between countries equals the expected change in exchange rates."
+      },
+      {
+        "id": "fc_0303",
+        "unit": 6,
+        "term": "Forward Exchange Rate",
+        "definition": "The rate agreed today for exchanging currencies at a future date."
+      },
+      {
+        "id": "fc_0304",
+        "unit": 6,
+        "term": "Spot Exchange Rate",
+        "definition": "The current rate for immediate currency exchange."
+      },
+      {
+        "id": "fc_0305",
+        "unit": 6,
+        "term": "Dirty Float",
+        "definition": "A managed floating exchange rate system with frequent central bank intervention."
+      },
+      {
+        "id": "fc_0306",
+        "unit": 6,
+        "term": "Sterilization",
+        "definition": "Central bank action to offset the impact of foreign exchange intervention on the domestic money supply."
+      },
+      {
+        "id": "fc_0307",
+        "unit": 6,
+        "term": "Balance of Payments Crisis",
+        "definition": "When a country cannot finance its current account deficit or defend its currency peg."
+      },
+      {
+        "id": "fc_0308",
+        "unit": 6,
+        "term": "Remittances and Current Account",
+        "definition": "Money sent home by migrant workers improves the current account of the receiving country."
+      },
+      {
+        "id": "fc_0309",
+        "unit": 6,
+        "term": "Portfolio Investment vs FDI",
+        "definition": "Portfolio is short-term financial assets; FDI is long-term investment with management control."
+      },
+      {
+        "id": "fc_0310",
+        "unit": 6,
+        "term": "Twin Deficits Hypothesis",
+        "definition": "Large government budget deficits often lead to large current account (trade) deficits."
+      },
+      {
+        "id": "fc_0311",
+        "unit": 6,
+        "term": "Savings-Investment Identity in Open Economy",
+        "definition": "National saving minus domestic investment equals net capital outflow."
+      },
+      {
+        "id": "fc_0312",
+        "unit": 6,
+        "term": "Net Capital Outflow and Real Interest Rate",
+        "definition": "Higher domestic real interest rates reduce net capital outflow."
+      },
+      {
+        "id": "fc_0313",
+        "unit": 6,
+        "term": "Effect of Increased Foreign Income",
+        "definition": "Increases demand for domestic exports, appreciating the domestic currency."
+      },
+      {
+        "id": "fc_0314",
+        "unit": 6,
+        "term": "Effect of Higher Domestic Inflation",
+        "definition": "Reduces competitiveness, depreciates the currency."
+      },
+      {
+        "id": "fc_0315",
+        "unit": 6,
+        "term": "J-Curve in Trade Balance",
+        "definition": "Trade balance may initially deteriorate after depreciation due to inelastic short-run demand."
+      },
+      {
+        "id": "fc_0316",
+        "unit": 6,
+        "term": "Elasticity and Trade Balance Improvement",
+        "definition": "Depreciation improves trade balance if the Marshall-Lerner condition holds (export + import demand elasticities sum > 1)."
+      },
+      {
+        "id": "fc_0317",
+        "unit": 6,
+        "term": " beggar-Thy-Neighbor Policy",
+        "definition": "Using tariffs or devaluation to improve one's trade balance at the expense of trading partners."
+      },
+      {
+        "id": "fc_0318",
+        "unit": 6,
+        "term": "Strategic Trade Policy",
+        "definition": "Government intervention to help domestic firms gain advantage in international competition."
+      },
+      {
+        "id": "fc_0319",
+        "unit": 6,
+        "term": "Environmental Standards and Trade",
+        "definition": "Concern that free trade may lead to a race to the bottom in environmental regulations."
+      },
+      {
+        "id": "fc_0320",
+        "unit": 6,
+        "term": "Labor Standards Argument for Protection",
+        "definition": "Using trade barriers to discourage imports from countries with poor working conditions."
+      },
+      {
+        "id": "fc_0321",
+        "unit": 6,
+        "term": "Optimal Tariff",
+        "definition": "A tariff that improves terms of trade for a large country but may provoke retaliation."
+      },
+      {
+        "id": "fc_0322",
+        "unit": 6,
+        "term": "Smoot-Hawley Tariff",
+        "definition": "Historical example of high U.S. tariffs in 1930 that worsened the Great Depression."
+      },
+      {
+        "id": "fc_0323",
+        "unit": 6,
+        "term": "NAFTA/USMCA Effects",
+        "definition": "Regional trade agreement that reduced barriers among U.S., Canada, and Mexico."
+      },
+      {
+        "id": "fc_0324",
+        "unit": 6,
+        "term": "European Union (EU)",
+        "definition": "Economic union with free movement of goods, services, labor, and capital plus a common currency for many members."
+      },
+      {
+        "id": "fc_0325",
+        "unit": 6,
+        "term": "Eurozone",
+        "definition": "Group of EU countries that share the euro as their common currency."
+      },
+      {
+        "id": "fc_0326",
+        "unit": 6,
+        "term": "Loss of Monetary Policy Independence",
+        "definition": "Countries in a currency union cannot set their own interest rates independently."
+      },
+      {
+        "id": "fc_0327",
+        "unit": 6,
+        "term": "Currency Board",
+        "definition": "Extreme fixed exchange rate system where domestic currency is fully backed by foreign reserves."
+      },
+      {
+        "id": "fc_0328",
+        "unit": 6,
+        "term": "Dollarization",
+        "definition": "When a country adopts the U.S. dollar as its official currency."
+      },
+      {
+        "id": "fc_0329",
+        "unit": 6,
+        "term": "Safe Haven Currency",
+        "definition": "A currency (e.g., USD, Swiss franc) that investors seek during times of global uncertainty."
+      },
+      {
+        "id": "fc_0330",
+        "unit": 6,
+        "term": "Carry Trade Unwinding",
+        "definition": "When investors rapidly exit high-yield currency positions, causing sharp depreciation."
+      },
+      {
+        "id": "fc_0331",
+        "unit": 6,
+        "term": "Terms of Trade Improvement",
+        "definition": "Rise in export prices relative to import prices, benefiting the country."
+      },
+      {
+        "id": "fc_0332",
+        "unit": 6,
+        "term": "Volatile Capital Flows",
+        "definition": "Sudden inflows or outflows of hot money that can destabilize exchange rates and economies."
+      },
+      {
+        "id": "fc_0333",
+        "unit": 6,
+        "term": "Capital Controls",
+        "definition": "Government restrictions on international capital flows to reduce volatility."
+      },
+      {
+        "id": "fc_0334",
+        "unit": 6,
+        "term": " Tobin Tax",
+        "definition": "Proposed small tax on currency transactions to discourage short-term speculation."
+      },
+      {
+        "id": "fc_0335",
+        "unit": 6,
+        "term": "International Monetary Fund (IMF)",
+        "definition": "Organization that provides loans and advice to countries facing balance of payments difficulties."
+      },
+      {
+        "id": "fc_0336",
+        "unit": 6,
+        "term": "Special Drawing Rights (SDR)",
+        "definition": "International reserve asset created by the IMF to supplement official reserves."
+      },
+      {
+        "id": "fc_0337",
+        "unit": 6,
+        "term": "Reserve Currency Status Benefits",
+        "definition": "Lower borrowing costs and seigniorage for the issuing country (e.g., U.S. dollar)."
+      },
+      {
+        "id": "fc_0338",
+        "unit": 6,
+        "term": "Triffin Dilemma",
+        "definition": "Conflict between providing global liquidity and maintaining confidence in a reserve currency."
+      },
+      {
+        "id": "fc_0339",
+        "unit": 6,
+        "term": "Asian Financial Crisis (1997)",
+        "definition": "Example of sudden capital outflow, currency depreciation, and IMF intervention."
+      },
+      {
+        "id": "fc_0340",
+        "unit": 6,
+        "term": "Global Supply Chains and Trade",
+        "definition": "Modern trade often involves intermediate goods crossing borders multiple times."
+      },
+      {
+        "id": "fc_0341",
+        "unit": 6,
+        "term": "Service Trade Surplus",
+        "definition": "When a country exports more services (e.g., finance, tourism, tech) than it imports."
+      },
+      {
+        "id": "fc_0342",
+        "unit": 6,
+        "term": "Merchandise Trade Deficit",
+        "definition": "When goods imports exceed goods exports (common for the U.S.)."
+      },
+      {
+        "id": "fc_0343",
+        "unit": 6,
+        "term": "Petrodollars",
+        "definition": "U.S. dollars earned by oil-exporting countries from petroleum sales."
+      },
+      {
+        "id": "fc_0344",
+        "unit": 6,
+        "term": "Sovereign Debt and Capital Flows",
+        "definition": "High government debt can raise interest rates and deter foreign investment."
+      },
+      {
+        "id": "fc_0345",
+        "unit": 6,
+        "term": "Exchange Rate Pass-Through",
+        "definition": "The extent to which currency depreciation raises domestic prices of imported goods."
+      },
+      {
+        "id": "fc_0346",
+        "unit": 6,
+        "term": "Sticky Prices and Exchange Rates",
+        "definition": "In the short run, prices may not adjust fully, so exchange rate changes affect real variables more."
+      },
+      {
+        "id": "fc_0347",
+        "unit": 6,
+        "term": "Long-Run Neutrality of Money in Open Economy",
+        "definition": "Money supply changes affect nominal exchange rates and prices but not real variables."
+      },
+      {
+        "id": "fc_0348",
+        "unit": 6,
+        "term": "Mundell-Fleming Model",
+        "definition": "IS-LM model extended to open economies with capital mobility and exchange rates."
+      },
+      {
+        "id": "fc_0349",
+        "unit": 6,
+        "term": "Perfect Capital Mobility Assumption",
+        "definition": "Interest rates are equalized across countries (adjusted for expected exchange rate changes)."
+      },
+      {
+        "id": "fc_0350",
+        "unit": 6,
+        "term": "Policy Effectiveness in Open vs Closed Economy",
+        "definition": "Monetary policy is more powerful and fiscal policy less powerful in open economies with floating rates and capital mobility."
+      },
+      {
+        "id": "fc_0351",
+        "unit": 6,
+        "term": "Fixed Exchange Rate and Monetary Policy",
+        "definition": "Monetary policy must be used to maintain the peg, limiting independence."
+      },
+      {
+        "id": "fc_0352",
+        "unit": 6,
+        "term": "Floating Exchange Rate as Shock Absorber",
+        "definition": "Currency adjusts automatically to external shocks, stabilizing output."
+      },
+      {
+        "id": "fc_0353",
+        "unit": 6,
+        "term": "Imported Inflation",
+        "definition": "Inflation caused by rising prices of imported goods (often from depreciation)."
+      },
+      {
+        "id": "fc_0354",
+        "unit": 6,
+        "term": "Exported Inflation",
+        "definition": "When a country with high inflation passes it to trading partners via higher export prices."
+      },
+      {
+        "id": "fc_0355",
+        "unit": 6,
+        "term": "Harmonized Tariff Schedule",
+        "definition": "International system for classifying goods and setting tariff rates."
+      },
+      {
+        "id": "fc_0356",
+        "unit": 6,
+        "term": "Rules of Origin in Trade Agreements",
+        "definition": "Requirements to determine if a good qualifies for preferential tariff treatment."
+      },
+      {
+        "id": "fc_0357",
+        "unit": 6,
+        "term": "Intellectual Property Protection in Trade",
+        "definition": "WTO TRIPS agreement sets minimum standards for patents, copyrights, etc."
+      },
+      {
+        "id": "fc_0358",
+        "unit": 6,
+        "term": "Sanctions and Trade",
+        "definition": "Economic penalties (trade restrictions) used for political reasons."
+      },
+      {
+        "id": "fc_0359",
+        "unit": 6,
+        "term": "Boycott",
+        "definition": "Consumer or government refusal to buy goods from a particular country."
+      },
+      {
+        "id": "fc_0360",
+        "unit": 6,
+        "term": "Comparative Advantage and Income Distribution",
+        "definition": "Trade creates winners (export sectors) and losers (import-competing sectors) within a country."
+      },
+      {
+        "id": "fc_0361",
+        "unit": 6,
+        "term": "Adjustment Assistance",
+        "definition": "Government programs to help workers displaced by international trade."
+      },
+      {
+        "id": "fc_0362",
+        "unit": 6,
+        "term": "Stolper-Samuelson Theorem",
+        "definition": "Trade benefits owners of abundant factors and hurts owners of scarce factors."
+      },
+      {
+        "id": "fc_0363",
+        "unit": 6,
+        "term": "Specific Factors Model",
+        "definition": "Short-run model where some factors are immobile between industries."
+      },
+      {
+        "id": "fc_0364",
+        "unit": 6,
+        "term": "Heckscher-Ohlin Model",
+        "definition": "Countries export goods that intensively use their abundant factors of production."
+      }
+    ]

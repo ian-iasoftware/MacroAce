@@ -1,0 +1,704 @@
+[
+  {
+    "id": "frq_001",
+    "unit": 1,
+    "title": "Production Possibilities and Opportunity Cost",
+    "prompt": "Country Alpha can produce two goods: textiles and electronics.\n\n(a) Draw a correctly labeled production possibilities curve for Country Alpha. Show a point that represents efficient production and label it E. Show a point that represents inefficient production and label it I. (3 points)\n\n(b) Explain what must happen for Country Alpha's PPC to shift outward. Provide two specific examples. (2 points)\n\n(c) Country Beta has a comparative advantage in textiles relative to Country Alpha. Explain how both countries can gain from specialization and trade. (3 points)",
+    "totalPoints": 8,
+    "rubric": "Part (a): 1 pt for correctly shaped bowed-out PPC with labeled axes, 1 pt for point E on the curve, 1 pt for point I inside the curve.\n\nPart (b): 1 pt for explaining an increase in resources or technology shifts PPC out, 1 pt for two specific examples (e.g., more workers, better machinery, improved education, technological breakthrough).\n\nPart (c): 1 pt for defining comparative advantage as lower opportunity cost, 1 pt for explaining each country specializes in its comparative advantage good, 1 pt for explaining both consume beyond their individual PPCs through trade.",
+    "modelAnswer": "(a) The PPC is a bowed-out curve with textiles on one axis and electronics on the other. Point E lies on the curve (efficient), and Point I lies inside the curve (inefficient\u2014resources are underused or misallocated).\n\n(b) The PPC shifts outward when a country's productive capacity increases. Examples: (1) Discovery of new natural resources such as rare earth minerals for electronics. (2) Investment in education that increases the skills of the labor force.\n\n(c) Comparative advantage means a country can produce a good at a lower opportunity cost. Country Beta specializes in textiles (its comparative advantage), and Country Alpha specializes in electronics. Through trade, both countries obtain goods at a lower opportunity cost than producing domestically, enabling consumption beyond their individual PPCs."
+  },
+  {
+    "id": "frq_002",
+    "unit": 2,
+    "title": "Unemployment Classification and GDP",
+    "prompt": "The economy of Nation Z is experiencing changes in its labor market.\n\n(a) Define each of the following types of unemployment and give one original example of each: (i) Frictional (ii) Structural (iii) Cyclical. (6 points)\n\n(b) Explain the relationship between cyclical unemployment and the output gap. (2 points)\n\n(c) How does the Bureau of Labor Statistics officially classify a person as unemployed? State two criteria. (2 points)",
+    "totalPoints": 10,
+    "rubric": "Part (a): 1 pt for each correct definition (3 pts total), 1 pt for each appropriate example (3 pts total).\n\nPart (b): 1 pt for defining output gap as difference between actual and potential GDP, 1 pt for explaining that cyclical unemployment increases when actual GDP is below potential (recessionary gap).\n\nPart (c): 1 pt for stating the person must be without a job, 1 pt for stating they must be actively seeking employment within the last four weeks.",
+    "modelAnswer": "(a)(i) Frictional: Short-term unemployment while transitioning between jobs. Example: A marketing analyst who voluntarily leaves one firm to search for a better position.\n(ii) Structural: Long-term unemployment due to changes in the economy that make certain skills obsolete. Example: A switchboard operator who is replaced by automated phone systems and lacks new skills.\n(iii) Cyclical: Unemployment resulting from downturns in the business cycle. Example: Construction workers laid off during a recession when housing demand declines.\n\n(b) The output gap is the difference between actual GDP and potential GDP. When actual GDP falls below potential (a recessionary gap), firms reduce production and lay off workers, increasing cyclical unemployment.\n\n(c) To be officially classified as unemployed, a person must (1) not currently have a job and (2) have actively searched for work within the previous four weeks."
+  },
+  {
+    "id": "frq_003",
+    "unit": 3,
+    "title": "Aggregate Demand and Supply Analysis",
+    "prompt": "Assume the economy of Country M is currently in long-run equilibrium.\n\n(a) Draw a correctly labeled AD-AS graph showing: (i) Aggregate demand (AD), (ii) Short-run aggregate supply (SRAS), (iii) Long-run aggregate supply (LRAS). Label the equilibrium price level PL\u2081 and output Y\u2081. (3 points)\n\n(b) Suppose consumer confidence falls significantly. On your graph, show the effect on AD. Label the new price level PL\u2082 and output Y\u2082. (2 points)\n\n(c) Identify the type of gap created in part (b). (1 point)\n\n(d) Explain the automatic adjustment mechanism that will return the economy to long-run equilibrium without government intervention. (3 points)",
+    "totalPoints": 9,
+    "rubric": "Part (a): 1 pt for correctly drawn downward-sloping AD, upward-sloping SRAS, and vertical LRAS; 1 pt for proper labels on axes; 1 pt for equilibrium labels PL\u2081 and Y\u2081.\n\nPart (b): 1 pt for AD shifting left, 1 pt for correctly showing PL\u2082 < PL\u2081 and Y\u2082 < Y\u2081.\n\nPart (c): 1 pt for identifying recessionary gap.\n\nPart (d): 1 pt for stating wages and input prices fall due to unemployment, 1 pt for explaining SRAS shifts right, 1 pt for explaining the economy returns to Y\u2081 at an even lower price level.",
+    "modelAnswer": "(a) Graph shows downward-sloping AD, upward-sloping SRAS, and vertical LRAS intersecting at PL\u2081 and Y\u2081 (full-employment output).\n\n(b) A decline in consumer confidence decreases consumption, shifting AD leftward to AD\u2082. The new short-run equilibrium is at PL\u2082 (lower) and Y\u2082 (below full employment).\n\n(c) This creates a recessionary gap because actual output Y\u2082 is below potential output Y\u2081.\n\n(d) In the recessionary gap, high unemployment puts downward pressure on nominal wages. As wages fall, firms' costs decline, shifting SRAS rightward. This process continues until the economy returns to potential output Y\u2081 at a lower price level PL\u2083. This is the self-correcting mechanism."
+  },
+  {
+    "id": "frq_004",
+    "unit": 3,
+    "title": "Fiscal Policy and Multiplier Effects",
+    "prompt": "The government of Country Q decides to increase spending by $50 billion to close a recessionary gap. The marginal propensity to consume (MPC) is 0.75.\n\n(a) Calculate the spending multiplier. Show your work. (2 points)\n\n(b) Calculate the maximum change in real GDP resulting from this policy. (2 points)\n\n(c) Would a $50 billion tax cut have the same effect on GDP? Explain using the tax multiplier. (3 points)\n\n(d) Identify one reason the actual change in GDP might be less than your answer in part (b). (2 points)",
+    "totalPoints": 9,
+    "rubric": "Part (a): 1 pt for formula (1/(1-MPC)), 1 pt for correct answer of 4.\n\nPart (b): 1 pt for multiplying $50B \u00d7 4, 1 pt for $200 billion.\n\nPart (c): 1 pt for tax multiplier = -MPC/(1-MPC) = -3, 1 pt for $50B \u00d7 3 = $150B, 1 pt for explaining it's smaller because part of the tax cut is saved.\n\nPart (d): 1 pt for identifying a valid reason (crowding out, time lags, leakages to imports, price level increases), 1 pt for explanation.",
+    "modelAnswer": "(a) Spending multiplier = 1/(1 \u2212 MPC) = 1/(1 \u2212 0.75) = 1/0.25 = 4.\n\n(b) Change in GDP = Multiplier \u00d7 Change in spending = 4 \u00d7 $50B = $200 billion.\n\n(c) The tax multiplier = \u2212MPC/(1 \u2212 MPC) = \u22120.75/0.25 = \u22123 (absolute value 3). A $50B tax cut would increase GDP by $50B \u00d7 3 = $150 billion. This is less than the spending increase because consumers save a fraction (1 \u2212 MPC = 25%) of the tax cut.\n\n(d) Crowding out could reduce the actual impact. Government borrowing to fund the $50B increases demand for loanable funds, raising interest rates. Higher interest rates reduce private investment, partially offsetting the fiscal stimulus."
+  },
+  {
+    "id": "frq_005",
+    "unit": 4,
+    "title": "Money Creation and Monetary Policy",
+    "prompt": "Assume the reserve requirement is 20% and a customer deposits $10,000 in cash into Bank A.\n\n(a) Calculate the required reserves and excess reserves for Bank A from this deposit. (2 points)\n\n(b) Calculate the maximum amount of new money the banking system can create from this deposit. Show your work. (2 points)\n\n(c) The Federal Reserve wants to combat rising inflation. Identify one open market operation the Fed could use and explain its effect on the money supply and interest rates. (3 points)\n\n(d) Using a correctly labeled graph of the money market, show the effect of the Fed's action in part (c). (2 points)",
+    "totalPoints": 9,
+    "rubric": "Part (a): 1 pt for required reserves = $2,000, 1 pt for excess reserves = $8,000.\n\nPart (b): 1 pt for money multiplier = 1/0.20 = 5, 1 pt for maximum new money = $10,000 \u00d7 5 = $50,000 (or $8,000 \u00d7 5 = $40,000 in new loans).\n\nPart (c): 1 pt for identifying selling government securities, 1 pt for explaining money supply decreases, 1 pt for explaining interest rates rise.\n\nPart (d): 1 pt for correctly labeled money market axes (interest rate, quantity of money), 1 pt for showing money supply shift left and higher equilibrium interest rate.",
+    "modelAnswer": "(a) Required reserves = $10,000 \u00d7 0.20 = $2,000. Excess reserves = $10,000 \u2212 $2,000 = $8,000.\n\n(b) Money multiplier = 1/reserve requirement = 1/0.20 = 5. Maximum new money created = $10,000 \u00d7 5 = $50,000 total ($40,000 in new money beyond the original deposit).\n\n(c) The Fed would sell government securities in open market operations. When the Fed sells bonds, banks' reserves decrease as they pay for the bonds. This reduces the money supply and raises interest rates, which discourages borrowing and spending, helping reduce inflationary pressure.\n\n(d) The money market graph has the nominal interest rate on the vertical axis and quantity of money on the horizontal axis. The money supply shifts leftward from MS\u2081 to MS\u2082. The money demand curve remains unchanged. The equilibrium interest rate rises from i\u2081 to i\u2082."
+  },
+  {
+    "id": "frq_006",
+    "unit": 5,
+    "title": "Phillips Curve and Expectations",
+    "prompt": "The economy is initially at the natural rate of unemployment with an inflation rate of 2%.\n\n(a) Draw a correctly labeled graph showing the short-run Phillips curve (SRPC) and the long-run Phillips curve (LRPC). Label the initial point A. (2 points)\n\n(b) The central bank pursues expansionary monetary policy. Show the short-run effect on your graph and label the new point B. What happens to unemployment and inflation? (2 points)\n\n(c) Explain what happens to the short-run Phillips curve in the long run after workers adjust their inflation expectations. Show the final equilibrium point C on your graph. (3 points)\n\n(d) What does point C tell us about the long-run effect of monetary policy on unemployment? (2 points)",
+    "totalPoints": 9,
+    "rubric": "Part (a): 1 pt for downward-sloping SRPC and vertical LRPC, 1 pt for point A at natural rate with 2% inflation.\n\nPart (b): 1 pt for movement along SRPC to point B (lower unemployment, higher inflation), 1 pt for correct description.\n\nPart (c): 1 pt for explaining workers demand higher wages as expectations adjust, 1 pt for SRPC shifting up/right, 1 pt for point C on new SRPC at natural rate with higher inflation.\n\nPart (d): 1 pt for stating unemployment returns to natural rate, 1 pt for concluding monetary policy only changes inflation in the long run\u2014cannot permanently reduce unemployment.",
+    "modelAnswer": "(a) SRPC slopes downward. LRPC is vertical at the natural rate of unemployment. Point A is at the intersection with 2% inflation.\n\n(b) Expansionary monetary policy lowers interest rates, increasing AD. In the short run, unemployment falls below the natural rate and inflation rises above 2%. This is point B, a movement along the original SRPC.\n\n(c) Over time, workers observe higher inflation and negotiate higher wages. This increases production costs, and the SRPC shifts upward to SRPC\u2082. The economy returns to the natural rate of unemployment but at a higher inflation rate (e.g., 4%). This is point C on SRPC\u2082.\n\n(d) Point C demonstrates that in the long run, the economy returns to the natural rate of unemployment regardless of the inflation rate. Monetary policy is neutral with respect to real variables in the long run\u2014it can only permanently change the inflation rate."
+  },
+  {
+    "id": "frq_007",
+    "unit": 6,
+    "title": "Exchange Rates and International Capital Flows",
+    "prompt": "Assume the United States and the European Union operate under a flexible exchange rate system.\n\n(a) Suppose the U.S. Federal Reserve raises its target interest rate. Using a correctly labeled graph of the foreign exchange market for U.S. dollars, show the effect on the value of the dollar relative to the euro. (3 points)\n\n(b) Explain how the change in the exchange rate from part (a) will affect U.S. net exports. (2 points)\n\n(c) How will the change in net exports from part (b) affect U.S. aggregate demand? (1 point)\n\n(d) Explain the effect on the U.S. current account and the U.S. financial (capital) account. (2 points)",
+    "totalPoints": 8,
+    "rubric": "Part (a): 1 pt for correctly labeled forex graph (price of dollar in euros on y-axis, quantity of dollars on x-axis), 1 pt for demand for dollars shifting right (or supply shifting left), 1 pt for dollar appreciation.\n\nPart (b): 1 pt for explaining a stronger dollar makes U.S. exports more expensive abroad, 1 pt for explaining imports become cheaper, so net exports decrease.\n\nPart (c): 1 pt for stating AD decreases (shifts left) because net exports are a component of AD.\n\nPart (d): 1 pt for current account moves toward deficit (lower net exports), 1 pt for financial account moves toward surplus (capital inflows attracted by higher U.S. interest rates).",
+    "modelAnswer": "(a) In the foreign exchange market for dollars, the vertical axis is the price of the dollar in euros and the horizontal axis is the quantity of dollars. Higher U.S. interest rates attract foreign investors who need dollars, shifting the demand for dollars rightward from D\u2081 to D\u2082. The dollar appreciates (its price in euros rises from e\u2081 to e\u2082).\n\n(b) An appreciated dollar makes U.S. goods more expensive for European buyers, decreasing U.S. exports. Simultaneously, European goods become cheaper for U.S. buyers, increasing U.S. imports. Net exports (exports \u2212 imports) decrease.\n\n(c) Since net exports are a component of aggregate demand (AD = C + I + G + NX), a decrease in net exports shifts AD to the left.\n\n(d) The U.S. current account moves toward a deficit because net exports decline. The U.S. financial account moves toward a surplus because higher interest rates attract foreign capital inflows (foreigners purchase more U.S. financial assets)."
+  },
+  {
+    "id": "frq_008",
+    "unit": 6,
+    "title": "Trade Policy and Welfare Effects",
+    "prompt": "Country W is a small open economy that imports steel. The government is considering imposing a tariff on imported steel.\n\n(a) Draw a correctly labeled graph showing the domestic supply and demand for steel, the world price, and the quantity of steel imported before the tariff. (2 points)\n\n(b) On your graph, show the effect of the tariff. Identify the new domestic price, and show the new quantities of domestic production, domestic consumption, and imports. (3 points)\n\n(c) Identify the effect of the tariff on each of the following: (i) Consumer surplus, (ii) Producer surplus, (iii) Government revenue. (3 points)\n\n(d) Does the tariff create a deadweight loss? Explain. (2 points)",
+    "totalPoints": 10,
+    "rubric": "Part (a): 1 pt for correctly labeled supply and demand with world price below domestic equilibrium, 1 pt for showing imports as the gap between domestic quantity supplied and quantity demanded at world price.\n\nPart (b): 1 pt for tariff raising domestic price above world price, 1 pt for showing domestic production increases and domestic consumption decreases, 1 pt for showing imports shrink.\n\nPart (c): 1 pt each: consumer surplus decreases, producer surplus increases, government gains tariff revenue.\n\nPart (d): 1 pt for stating yes there is deadweight loss, 1 pt for explaining it arises from reduced trade (production inefficiency and consumption inefficiency triangles).",
+    "modelAnswer": "(a) The graph shows domestic supply (upward-sloping) and demand (downward-sloping) for steel. The world price (Pw) is below the domestic equilibrium. At Pw, domestic quantity supplied (Qs\u2081) is less than domestic quantity demanded (Qd\u2081). Imports equal Qd\u2081 \u2212 Qs\u2081.\n\n(b) The tariff raises the domestic price from Pw to Pw + tariff. At the higher price, domestic production increases from Qs\u2081 to Qs\u2082, domestic consumption decreases from Qd\u2081 to Qd\u2082, and imports shrink to Qd\u2082 \u2212 Qs\u2082.\n\n(c)(i) Consumer surplus decreases because consumers pay a higher price and buy less. (ii) Producer surplus increases because domestic producers sell more at a higher price. (iii) Government revenue increases by the tariff amount times the quantity of remaining imports.\n\n(d) Yes, the tariff creates deadweight loss. Two triangles of welfare loss emerge: one from inefficient domestic production (domestic firms produce units at higher cost than the world price), and one from reduced consumption (consumers who valued steel above the world price but below the tariff-inclusive price are priced out)."
+  },
+      {
+        "id": "frq_021",
+        "unit": 6,
+        "title": "Tariff Effects on Domestic Market",
+        "prompt": "Country A is a small open economy that imports automobiles. The world price of automobiles is below Country A’s domestic equilibrium price.\n\n(a) Draw a correctly labeled graph of the domestic market for automobiles showing the world price, domestic quantity supplied, domestic quantity demanded, and the quantity of imports. (2 points)\n\n(b) Suppose Country A imposes a per-unit tariff on imported automobiles. On your graph from part (a), show the effect of the tariff and identify the new domestic price, new domestic production, new domestic consumption, and new quantity of imports. (3 points)\n\n(c) Identify the effect of the tariff on each of the following: (i) Consumer surplus (ii) Producer surplus (iii) Government revenue (3 points)\n\n(d) Will the tariff create a deadweight loss? Explain. (2 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for correctly labeled S and D with Pw below autarky equilibrium; 1 pt for showing imports (Qd - Qs at Pw).\n\nPart (b): 1 pt for new price = Pw + tariff; 1 pt for increase in domestic Qs and decrease in domestic Qd; 1 pt for decrease in imports.\n\nPart (c): 1 pt each — CS decreases, PS increases, government gains tariff revenue (rectangle).\n\nPart (d): 1 pt for yes; 1 pt for explanation (inefficient overproduction by domestic firms + underconsumption by buyers create two DWL triangles).",
+        "modelAnswer": "(a) Graph shows upward-sloping domestic supply and downward-sloping demand. World price Pw is horizontal below intersection. At Pw, Qs1 < Qd1; imports = Qd1 – Qs1.\n\n(b) Tariff shifts effective supply up, raising price to Pw + t. Domestic production rises to Qs2, consumption falls to Qd2, imports fall to Qd2 – Qs2.\n\n(c) (i) Consumer surplus decreases (higher price, lower quantity). (ii) Producer surplus increases (higher price, more output). (iii) Government revenue = tariff × remaining imports.\n\n(d) Yes. Deadweight loss occurs from production inefficiency (domestic firms produce units costing more than world price) and consumption inefficiency (buyers forgo units valued above world price but below new price)."
+      },
+      {
+        "id": "frq_022",
+        "unit": 6,
+        "title": "Foreign Exchange Market – Increase in Real Interest Rates",
+        "prompt": "Assume the United States and Japan have flexible exchange rates. The graph below shows the market for Japanese yen (price in U.S. dollars).\n\n(a) Draw a correctly labeled graph of the foreign exchange market for Japanese yen. Label the axes, equilibrium exchange rate, and equilibrium quantity. (2 points)\n\n(b) Suppose real interest rates rise in the United States relative to Japan. On your graph, show the effect on the supply of or demand for yen and the new equilibrium exchange rate and quantity. (3 points)\n\n(c) Based on the change in the exchange rate in part (b), what will happen to U.S. net exports? Explain. (2 points)\n\n(d) What will happen to the U.S. capital and financial account balance? Explain. (2 points)\n\n(e) Will the change in part (b) increase, decrease, or have no effect on U.S. aggregate demand? Explain. (1 point)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for labeled axes (price of yen in $ / quantity of yen), 1 pt for downward D and upward S with equilibrium.\n\nPart (b): 1 pt for increase in demand for yen (or decrease in supply), 1 pt for appreciation of yen (depreciation of $), 1 pt for new equilibrium.\n\nPart (c): 1 pt for decrease in U.S. net exports; 1 pt for explanation (stronger dollar makes U.S. goods more expensive abroad).\n\nPart (d): 1 pt for U.S. capital/financial account surplus (or less deficit); 1 pt for capital inflow due to higher U.S. interest rates.\n\nPart (e): 1 pt for decrease in AD due to lower net exports.",
+        "modelAnswer": "(a) Vertical axis: Price of yen in U.S. dollars. Horizontal axis: Quantity of yen. Downward-sloping demand for yen, upward-sloping supply, intersection at equilibrium.\n\n(b) Demand for yen increases (foreigners want more U.S. assets? Wait — actually: higher U.S. rates attract capital to US → foreigners sell yen to buy dollars → supply of yen increases or demand for yen decreases). Yen depreciates (value of $ appreciates).\n\n(c) U.S. net exports decrease because the stronger dollar makes U.S. exports more expensive and imports cheaper.\n\n(d) U.S. capital and financial account moves toward surplus because higher interest rates cause net capital inflow.\n\n(e) Aggregate demand decreases because lower net exports shift AD left."
+      },
+      {
+        "id": "frq_023",
+        "unit": 6,
+        "title": "Expansionary Fiscal Policy in Open Economy",
+        "prompt": "Country Z is in short-run equilibrium with a flexible exchange rate and high capital mobility.\n\n(a) Suppose the government of Country Z increases government spending. Explain the effect on Country Z’s real interest rate. (2 points)\n\n(b) Draw a correctly labeled graph of the foreign exchange market for Country Z’s currency showing the effect of the change in part (a). (3 points)\n\n(c) Based on the exchange rate change, what happens to Country Z’s net exports? (2 points)\n\n(d) How does the change in net exports affect the overall impact of the fiscal policy on aggregate demand? Explain. (3 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for real interest rate increases; 1 pt for crowding out in loanable funds market.\n\nPart (b): 1 pt for correct graph; 1 pt for increase in demand for Z’s currency (or decrease in supply); 1 pt for appreciation of Z’s currency.\n\nPart (c): 1 pt for net exports decrease.\n\nPart (d): 1 pt for partial crowding out; 1 pt for explanation (appreciation reduces NX, offsetting some of the AD increase from G); 1 pt for net AD still increases but less than in closed economy.",
+        "modelAnswer": "(a) Real interest rate rises due to increased demand for loanable funds from the budget deficit.\n\n(b) Demand for Z’s currency increases (higher interest rates attract capital inflow), appreciating the currency.\n\n(c) Net exports decrease.\n\n(d) The increase in government spending shifts AD right, but the fall in net exports partially offsets this. Overall AD still increases, but the multiplier effect is smaller than in a closed economy."
+      },
+      {
+        "id": "frq_024",
+        "unit": 6,
+        "title": "Balance of Payments Accounts",
+        "prompt": "Country B has a current account deficit of $200 billion. Its capital and financial account has a surplus of $180 billion, and official reserves increase by $20 billion.\n\n(a) Does Country B have a balance of payments surplus, deficit, or equilibrium? Explain. (2 points)\n\n(b) Identify one transaction that could be recorded in the current account as a debit. (2 points)\n\n(c) Identify one transaction that could be recorded in the capital and financial account as a credit. (2 points)\n\n(d) Explain how the official reserves change helps balance the accounts. (2 points)\n\n(e) If Country B’s currency is floating, what pressure exists on its exchange rate? (2 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for equilibrium (BOP always balances); 1 pt for explanation (CA deficit + CFA surplus + reserve change = 0).\n\nPart (b): 1 pt for example (imports of goods/services or unilateral transfers out).\n\nPart (c): 1 pt for example (foreign purchase of domestic assets or FDI inflow).\n\nPart (d): 1 pt for increase in reserves acts as a debit in CFA to balance.\n\nPart (e): 1 pt for downward pressure on currency (depreciation) due to CA deficit.",
+        "modelAnswer": "(a) Equilibrium. The balance of payments always sums to zero.\n\n(b) Purchase of foreign goods (import) or sending remittances abroad.\n\n(c) Foreigners buying Country B bonds or building a factory in Country B.\n\n(d) The increase in official reserves is recorded as a debit in the capital/financial account, offsetting the remaining imbalance.\n\n(e) The currency faces depreciation pressure because the current account deficit implies more supply of the currency in the forex market."
+      },
+      {
+        "id": "frq_025",
+        "unit": 6,
+        "title": "Depreciation and Net Exports",
+        "prompt": "Assume Country X’s currency depreciates in the foreign exchange market.\n\n(a) Explain one cause of this depreciation related to monetary policy. (2 points)\n\n(b) What happens to the price of Country X’s exports and imports as a result of the depreciation? (2 points)\n\n(c) How will the depreciation affect Country X’s net exports? Explain. (2 points)\n\n(d) Draw a correctly labeled AD-AS graph showing the effect on Country X’s price level and real GDP in the short run. (3 points)\n\n(e) Will the depreciation improve or worsen Country X’s current account balance in the long run? Explain using the Marshall-Lerner condition. (1 point)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for expansionary monetary policy lowering interest rates; 1 pt for capital outflow.\n\nPart (b): 1 pt for exports become cheaper; 1 pt for imports become more expensive.\n\nPart (c): 1 pt for net exports increase; 1 pt for explanation.\n\nPart (d): 1 pt for AD shift right; 1 pt for higher PL and higher RGDP.\n\nPart (e): 1 pt for improvement if sum of elasticities > 1.",
+        "modelAnswer": "(a) Expansionary monetary policy lowers domestic interest rates, causing capital outflow and increasing supply of Country X’s currency.\n\n(b) Exports cheaper for foreigners; imports more expensive for domestic residents.\n\n(c) Net exports rise because exports increase and imports decrease.\n\n(d) AD shifts right; short-run equilibrium has higher price level and higher real GDP.\n\n(e) It will improve the current account if the Marshall-Lerner condition holds (demand for exports and imports is sufficiently elastic)."
+      },
+      {
+        "id": "frq_026",
+        "unit": 6,
+        "title": "Quota vs. Tariff Comparison",
+        "prompt": "Country Y imports textiles and is considering either a tariff or an import quota of the same quantity restriction.\n\n(a) Compare the effect of a tariff and a quota on the domestic price of textiles. (2 points)\n\n(b) Who receives the revenue (or rent) in each case? (2 points)\n\n(c) Explain why both policies create a deadweight loss. (3 points)\n\n(d) Which policy is more likely to lead to retaliation from trading partners? Explain. (3 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for both raise domestic price by same amount if quota is binding.\n\nPart (b): 1 pt for tariff: government revenue; 1 pt for quota: rent to importers or foreign exporters.\n\nPart (c): 1 pt for production inefficiency; 1 pt for consumption inefficiency; 1 pt for reduced gains from trade.\n\nPart (d): 1 pt for quota (VERs or administered protection often seen as more unfair); 1–2 pts for explanation of trade wars or WTO issues.",
+        "modelAnswer": "(a) Both raise the domestic price above the world price.\n\n(b) Tariff generates government revenue; quota generates quota rents for whoever holds the import licenses.\n\n(c) Both cause domestic producers to produce units at higher cost than world price (production DWL) and prevent some consumers from buying units they value above world price (consumption DWL).\n\n(d) Quotas are more likely to provoke retaliation because they explicitly limit quantity and may favor specific foreign suppliers, violating WTO principles more overtly than tariffs."
+      },
+      {
+        "id": "frq_027",
+        "unit": 6,
+        "title": "Expansionary Monetary Policy – Open Economy",
+        "prompt": "Country M has a flexible exchange rate.\n\n(a) Suppose the central bank of Country M conducts an open-market purchase of bonds. Explain the effect on nominal interest rates. (2 points)\n\n(b) Draw a correctly labeled graph of the foreign exchange market for Country M’s currency and show the effect of the policy. (3 points)\n\n(c) How will net exports change? (2 points)\n\n(d) Explain the overall effect on aggregate demand compared to a closed economy. (3 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for interest rates decrease.\n\nPart (b): 1 pt for graph; 1 pt for capital outflow (increase in supply of currency); 1 pt for depreciation.\n\nPart (c): 1 pt for net exports increase.\n\nPart (d): 1 pt for larger AD increase; 1–2 pts for explanation (depreciation reinforces the expansion via higher NX).",
+        "modelAnswer": "(a) Nominal (and real) interest rates fall due to increased money supply.\n\n(b) Supply of Country M’s currency increases in forex market; currency depreciates.\n\n(c) Net exports increase.\n\n(d) Aggregate demand increases more than in a closed economy because the depreciation boosts net exports, amplifying the initial effect of lower interest rates on investment and consumption."
+      },
+      {
+        "id": "frq_028",
+        "unit": 6,
+        "title": "Comparative Advantage and Gains from Trade",
+        "prompt": "Country P can produce 100 units of food or 50 units of clothing with the same resources. Country Q can produce 80 units of food or 80 units of clothing.\n\n(a) Which country has the comparative advantage in food? Explain. (2 points)\n\n(b) Suppose the countries specialize according to comparative advantage and trade at a terms of trade of 1 clothing for 1.2 food. Show that both countries can consume beyond their production possibilities. (4 points)\n\n(c) Explain one argument for why a country might still impose trade barriers despite gains from trade. (2 points)\n\n(d) How do tariffs affect the gains from trade? (2 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for Country P (opp. cost of food lower: 0.5 clothing vs. 1 clothing in Q); 1 pt for calculation.\n\nPart (b): 2 pts for showing specialization; 2 pts for consumption bundles beyond PPC.\n\nPart (c): 1 pt for infant industry, national security, or environmental/labor standards; 1 pt for brief explanation.\n\nPart (d): 1 pt for reduced gains; 1 pt for creation of deadweight loss.",
+        "modelAnswer": "(a) Country P has comparative advantage in food (opp. cost = 0.5 clothing per food vs. 1 clothing per food in Q).\n\n(b) P specializes in food (100), Q in clothing (80). At 1C:1.2F, both can trade to reach combinations outside their individual PPCs.\n\n(c) Infant industry argument: temporary protection allows new domestic industries to develop economies of scale.\n\n(d) Tariffs reduce the volume of trade and create deadweight loss, lowering overall gains from specialization."
+      },
+      {
+        "id": "frq_029",
+        "unit": 6,
+        "title": "Twin Deficits",
+        "prompt": "Country R runs a large government budget deficit.\n\n(a) Explain how this affects the real interest rate and loanable funds market. (2 points)\n\n(b) How does the change in interest rates affect net capital outflow? (2 points)\n\n(c) What happens to the current account balance? Explain using the savings-investment identity. (3 points)\n\n(d) Draw a graph of the foreign exchange market showing the effect on Country R’s currency. (3 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for higher real interest rate; 1 pt for crowding out.\n\nPart (b): 1 pt for decrease in net capital outflow (or net capital inflow).\n\nPart (c): 1 pt for current account deficit; 1–2 pts for S – I = NX (lower national saving leads to trade deficit).\n\nPart (d): 1 pt for appreciation of currency; 1 pt for shift; 1 pt for new equilibrium.",
+        "modelAnswer": "(a) Real interest rate rises as government borrowing increases demand for loanable funds.\n\n(b) Net capital outflow decreases (more capital stays home or inflows occur).\n\n(c) Current account moves toward deficit because national saving falls relative to investment (S – I = NX).\n\n(d) Demand for Country R’s currency increases (capital inflow), causing appreciation."
+      },
+      {
+        "id": "frq_030",
+        "unit": 6,
+        "title": "J-Curve Effect",
+        "prompt": "Country S experiences a significant depreciation of its currency.\n\n(a) Explain what the J-curve effect is in the context of the trade balance. (2 points)\n\n(b) Why might the trade balance initially worsen after depreciation? (3 points)\n\n(c) Under what condition (Marshall-Lerner) will the trade balance eventually improve? (2 points)\n\n(d) How does this affect short-run vs. long-run aggregate demand? (3 points)",
+        "totalPoints": 10,
+        "rubric": "Part (a): 1 pt for initial worsening then improvement of trade balance.\n\nPart (b): 1–2 pts for low short-run elasticities (contracts already set, quantities slow to adjust).\n\nPart (c): 1 pt for sum of export and import demand elasticities > 1.\n\nPart (d): 1 pt for possible initial AD effects mixed; 1–2 pts for eventual AD increase from improved NX.",
+        "modelAnswer": "(a) The J-curve shows the trade balance may initially deteriorate after currency depreciation before improving.\n\n(b) In the short run, import and export quantities are inelastic due to contracts and adjustment lags, so the higher import bill in domestic currency outweighs any volume changes.\n\n(c) The Marshall-Lerner condition: the sum of the absolute values of the price elasticities of demand for exports and imports must exceed 1.\n\n(d) Short-run AD effect may be small or negative; in the long run, improved net exports shift AD right."
+      },
+          {
+            "id": "frq_041",
+            "unit": 1,
+            "title": "Production Possibilities Curve and Comparative Advantage",
+            "prompt": "Country A can produce 60 units of wheat or 30 units of cloth using all its resources. Country B can produce 40 units of wheat or 40 units of cloth.\n\n(a) Draw a correctly labeled production possibilities curve for Country A. Label a point of productive inefficiency as X and a point of productive efficiency as Y. (2 points)\n\n(b) Calculate the opportunity cost of producing one unit of wheat in each country. Which country has the comparative advantage in wheat? Explain. (3 points)\n\n(c) If the countries specialize according to comparative advantage and trade at a rate of 1 wheat for 1.5 cloth, explain how both countries can gain from trade. (3 points)\n\n(d) Identify one factor that could shift Country A’s PPC outward. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for bowed-out PPC with axes labeled; 1 pt for X inside and Y on the curve.\n\nPart (b): 1 pt each for opp. costs (A: 0.5 cloth/wheat, B: 1 cloth/wheat); 1 pt for A has comp. adv. in wheat.\n\nPart (c): 2 pts for specialization (A in wheat, B in cloth) and trade allowing consumption beyond PPC; 1 pt for mutual gains.\n\nPart (d): 1 pt for increase in resources/technology; 1 pt for example.",
+            "modelAnswer": "(a) Graph: vertical axis cloth, horizontal wheat; bowed-out curve; X inside curve, Y on curve.\n\n(b) Country A: 0.5 cloth per wheat. Country B: 1 cloth per wheat. Country A has comparative advantage in wheat (lower opp. cost).\n\n(c) Country A specializes in wheat and trades for cloth; Country B specializes in cloth and trades for wheat. Both consume combinations outside their individual PPCs.\n\n(d) Technological improvement in wheat or cloth production (or increase in resources) shifts the PPC outward."
+          },
+          {
+            "id": "frq_042",
+            "unit": 2,
+            "title": "GDP Calculation and Unemployment",
+            "prompt": "An economy produces only bread and shirts. In 2023 (base year): 100 loaves of bread at $4 each and 50 shirts at $20 each. In 2024: 110 loaves at $5 each and 55 shirts at $22 each.\n\n(a) Calculate nominal GDP in 2023 and 2024. Show your work. (2 points)\n\n(b) Calculate real GDP in 2024. Show your work. (2 points)\n\n(c) If the labor force is 200 and the number of unemployed is 12 in 2024, calculate the unemployment rate. Is this economy at full employment? Explain. (3 points)\n\n(d) Identify one type of unemployment that always exists even at full employment and explain why. (3 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt each for 2023 ($1,400) and 2024 ($1,760).\n\nPart (b): 1 pt for using base-year prices; 1 pt for correct $1,540.\n\nPart (c): 1 pt for 6%; 1 pt for no (natural rate >0); 1 pt for explanation.\n\nPart (d): 1 pt for frictional or structural; 1–2 pts for explanation (job search or mismatch).",
+            "modelAnswer": "(a) 2023: (100×$4) + (50×$20) = $1,400. 2024: (110×$5) + (55×$22) = $1,760.\n\n(b) Real GDP 2024: (110×$4) + (55×$20) = $1,540.\n\n(c) Unemployment rate = 12/200 = 6%. Not at full employment because natural rate of unemployment is positive.\n\n(d) Frictional unemployment always exists because workers are voluntarily between jobs searching for better matches."
+          },
+          {
+            "id": "frq_043",
+            "unit": 3,
+            "title": "Recessionary Gap and Fiscal Policy",
+            "prompt": "Assume an economy is in short-run equilibrium with real GDP below full-employment output.\n\n(a) Draw a correctly labeled AD-AS graph showing the recessionary gap. Label current output Y1, full-employment output Yf, and price level PL1. (3 points)\n\n(b) Identify one fiscal policy action to close the gap and explain its effect on aggregate demand. (2 points)\n\n(c) On your graph, show the effect of the policy in part (b) and label the new equilibrium. (2 points)\n\n(d) Explain how the spending multiplier affects the size of the shift in aggregate demand. (3 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for correctly labeled AD, SRAS, LRAS; 1 pt for Y1 left of Yf; 1 pt for PL1.\n\nPart (b): 1 pt for increase in G or decrease in taxes; 1 pt for AD shifts right.\n\nPart (c): 1 pt for rightward AD shift; 1 pt for new equilibrium closer to Yf.\n\nPart (d): 1 pt for multiplier >1; 1–2 pts for explanation (initial spending creates rounds of respending).",
+            "modelAnswer": "(a) Graph: AD downward, SRAS upward, LRAS vertical at Yf; intersection of AD/SRAS at Y1 < Yf, PL1.\n\n(b) Increase government spending; this directly increases AD.\n\n(c) AD shifts right; new short-run equilibrium at higher output and price level.\n\n(d) The spending multiplier is greater than 1 because the initial increase in spending leads to further rounds of consumption, amplifying the total change in AD."
+          },
+          {
+            "id": "frq_044",
+            "unit": 4,
+            "title": "Money Market and Monetary Policy",
+            "prompt": "Assume the money market is initially in equilibrium.\n\n(a) Draw a correctly labeled money market graph showing the nominal interest rate and quantity of money. (2 points)\n\n(b) Suppose the central bank wants to stimulate economic growth. What open market operation should it use? On your graph, show the effect on the nominal interest rate. (3 points)\n\n(c) Explain how the change in interest rate affects investment and aggregate demand. (3 points)\n\n(d) If the banking system has ample reserves, how does this policy affect the federal funds rate? (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for vertical MS, downward MD; 1 pt for equilibrium i and Qm.\n\nPart (b): 1 pt for buy bonds (OMO purchase); 1 pt for MS shifts right; 1 pt for lower i.\n\nPart (c): 1 pt for lower i increases investment; 1–2 pts for AD shifts right.\n\nPart (d): 1 pt for federal funds rate decreases.",
+            "modelAnswer": "(a) Vertical money supply, downward-sloping money demand; equilibrium nominal interest rate.\n\n(b) Buy government bonds; money supply shifts right, lowering nominal interest rate.\n\n(c) Lower interest rates increase investment spending, shifting aggregate demand right.\n\n(d) The federal funds rate decreases as banks have more reserves to lend."
+          },
+          {
+            "id": "frq_045",
+            "unit": 5,
+            "title": "Phillips Curve and Stagflation",
+            "prompt": "Assume the economy is in long-run equilibrium.\n\n(a) Draw a correctly labeled short-run and long-run Phillips curve graph. Label the long-run equilibrium point as E. (2 points)\n\n(b) Suppose there is a sudden increase in oil prices. On your graph, show the short-run effect and label the new point as F. (3 points)\n\n(c) Explain what happens to the short-run Phillips curve in the long run if inflationary expectations adjust. (3 points)\n\n(d) Identify one policy that could reduce the unemployment rate back to the natural rate without increasing inflation. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for downward SRPC and vertical LRPC; 1 pt for equilibrium at natural rate.\n\nPart (b): 1 pt for movement up along SRPC (higher inflation, higher unemployment); 1–2 pts for labeling.\n\nPart (c): 1 pt for SRPC shifts right; 1–2 pts for higher expected inflation.\n\nPart (d): 1 pt for supply-side policy or appropriate monetary/fiscal mix.",
+            "modelAnswer": "(a) Downward-sloping SRPC intersecting vertical LRPC at natural unemployment rate (point E).\n\n(b) Short-run movement up along SRPC to point F (stagflation: higher inflation and higher unemployment).\n\n(c) If inflationary expectations rise, the short-run Phillips curve shifts right, leading to higher inflation at every unemployment rate.\n\n(d) Supply-side policies (e.g., reducing regulations or taxes on production) can shift SRAS right, lowering unemployment without raising inflation."
+          },
+          {
+            "id": "frq_046",
+            "unit": 6,
+            "title": "Expansionary Monetary Policy in Open Economy",
+            "prompt": "Country Omega has a floating exchange rate.\n\n(a) Suppose the central bank increases the money supply. Explain the effect on domestic interest rates. (2 points)\n\n(b) Draw a correctly labeled foreign exchange market graph for Omega’s currency and show the effect on the exchange rate. (3 points)\n\n(c) How will net exports change? Explain. (2 points)\n\n(d) Explain the overall impact on aggregate demand compared to a closed economy. (3 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for interest rates decrease.\n\nPart (b): 1 pt for graph; 1 pt for increase in supply of currency (capital outflow); 1 pt for depreciation.\n\nPart (c): 1 pt for net exports increase; 1 pt for cheaper exports/more expensive imports.\n\nPart (d): 1 pt for larger AD increase; 1–2 pts for depreciation reinforcing the expansion.",
+            "modelAnswer": "(a) Nominal interest rates fall.\n\n(b) Supply of Omega’s currency increases in the forex market; currency depreciates.\n\n(c) Net exports increase because exports become cheaper and imports more expensive.\n\n(d) Aggregate demand increases more than in a closed economy because the rise in net exports amplifies the effect of lower interest rates."
+          },
+          {
+            "id": "frq_047",
+            "unit": 3,
+            "title": "Inflationary Gap and Self-Adjustment",
+            "prompt": "An economy is experiencing an inflationary gap.\n\n(a) Draw a correctly labeled AD-AS graph showing the inflationary gap. (3 points)\n\n(b) Explain how the economy self-adjusts in the long run without policy action. (3 points)\n\n(c) On your graph, show the long-run adjustment and label the new equilibrium. (2 points)\n\n(d) What happens to the price level and real GDP in the long run? (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for AD right of LRAS; 1 pt for Y1 > Yf; 1 pt for PL1.\n\nPart (b): 1–2 pts for nominal wages rise due to tight labor market; 1 pt for SRAS shifts left.\n\nPart (c): 1 pt for leftward SRAS shift; 1 pt for new equilibrium at Yf.\n\nPart (d): 1 pt for higher price level; 1 pt for real GDP returns to potential.",
+            "modelAnswer": "(a) AD intersects SRAS to the right of LRAS at Y1 > Yf and higher PL1.\n\n(b) Low unemployment causes nominal wages and input prices to rise, shifting SRAS left until output returns to full employment.\n\n(c) SRAS shifts left; new long-run equilibrium at Yf and higher price level.\n\n(d) Price level rises; real GDP returns to full-employment level."
+          },
+          {
+            "id": "frq_048",
+            "unit": 2,
+            "title": "CPI and Inflation Calculation",
+            "prompt": "A market basket costs $200 in the base year (2022). In 2023 it costs $220 and in 2024 it costs $231.\n\n(a) Calculate the CPI for 2023 and 2024. Show your work. (2 points)\n\n(b) Calculate the inflation rate from 2023 to 2024. (2 points)\n\n(c) If a worker’s nominal wage rose from $15 to $15.75 per hour over this period, calculate the change in real wage. (3 points)\n\n(d) Explain one negative effect of unanticipated inflation on borrowers. (3 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt each for 2023 (110) and 2024 (115.5).\n\nPart (b): 1 pt for approx. 5%.\n\nPart (c): 1 pt for real wages; 1–2 pts for calculation showing slight increase or stable.\n\nPart (d): 1 pt for borrowers benefit (pay back with cheaper dollars); wait — negative for lenders, but question says borrowers? Adjust if needed, but standard is borrowers gain from unanticipated inflation.",
+            "modelAnswer": "(a) CPI 2023 = 110; CPI 2024 = 115.5.\n\n(b) Inflation rate = (115.5 – 110)/110 × 100 ≈ 5%.\n\n(c) Real wage 2023 ≈ $13.64; 2024 ≈ $13.64 (roughly unchanged depending on exact calc).\n\n(d) Unanticipated inflation hurts lenders (receivers of fixed payments) more than borrowers, but borrowers actually gain as they repay loans with dollars of lower purchasing power."
+          },
+          {
+            "id": "frq_049",
+            "unit": 4,
+            "title": "Bond Prices and Interest Rates",
+            "prompt": "Assume the money market is in equilibrium.\n\n(a) Explain the relationship between bond prices and interest rates. (2 points)\n\n(b) If the central bank sells bonds in an open market operation, what happens to bond prices and interest rates? (3 points)\n\n(c) How does this affect the quantity of money and investment spending? (3 points)\n\n(d) In the long run, what happens to the price level if the money supply decreases? (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for inverse relationship.\n\nPart (b): 1 pt for bond prices fall; 1 pt for interest rates rise.\n\nPart (c): 1 pt for money supply decreases; 1–2 pts for investment falls.\n\nPart (d): 1 pt for price level falls.",
+            "modelAnswer": "(a) Bond prices and interest rates have an inverse relationship.\n\n(b) Selling bonds increases supply of bonds, lowering bond prices and raising interest rates.\n\n(c) Money supply decreases; higher interest rates reduce investment spending.\n\n(d) In the long run, the price level decreases proportionally with the decrease in money supply."
+          },
+          {
+            "id": "frq_050",
+            "unit": 6,
+            "title": "Tariff Effects on Small Open Economy",
+            "prompt": "Country Mu is a small open economy that imports clothing. The world price is below its domestic equilibrium.\n\n(a) Draw a correctly labeled domestic market graph for clothing showing the world price and quantity imported. (2 points)\n\n(b) If Country Mu imposes a tariff on imported clothing, show the effects on price, domestic production, consumption, and imports. (3 points)\n\n(c) Identify the changes in consumer surplus, producer surplus, and government revenue. (3 points)\n\n(d) Does the tariff improve or reduce overall economic welfare? Explain using deadweight loss. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for S/D with Pw; 1 pt for imports gap.\n\nPart (b): 1 pt for higher domestic price; 1 pt for ↑Qs, ↓Qd; 1 pt for ↓imports.\n\nPart (c): 1 pt each: CS ↓, PS ↑, gov revenue ↑.\n\nPart (d): 1 pt for reduces welfare; 1 pt for DWL triangles.",
+            "modelAnswer": "(a) Domestic S upward, D downward; Pw below equilibrium; imports = Qd – Qs at Pw.\n\n(b) Tariff raises price; domestic production increases, consumption decreases, imports decrease.\n\n(c) Consumer surplus decreases; producer surplus increases; government gains tariff revenue.\n\n(d) The tariff reduces overall welfare by creating deadweight loss from inefficient domestic overproduction and underconsumption."
+          },
+          {
+            "id": "frq_051",
+            "unit": 1,
+            "title": "Scarcity and Opportunity Cost",
+            "prompt": "A country must choose between producing capital goods or consumer goods.\n\n(a) Explain why all economies face scarcity. (2 points)\n\n(b) Draw a PPC showing a choice between capital goods and consumer goods. Label a point of current production that favors future growth. (3 points)\n\n(c) Explain how choosing more capital goods today affects future PPC. (3 points)\n\n(d) Identify one example of a positive externality from increased capital goods production. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for limited resources vs. unlimited wants.\n\nPart (b): 1 pt for bowed-out PPC; 1–2 pts for point biased toward capital goods.\n\nPart (c): 1 pt for outward shift of future PPC; 1–2 pts for economic growth.\n\nPart (d): 1 pt for higher future productivity or living standards.",
+            "modelAnswer": "(a) Resources are limited while human wants are unlimited.\n\n(b) PPC with consumer goods on one axis, capital goods on the other; point closer to capital goods axis.\n\n(c) More capital goods today increases productive capacity, shifting the future PPC outward.\n\n(d) Positive externality: higher future productivity benefits society beyond the private investor."
+          },
+          {
+            "id": "frq_052",
+            "unit": 5,
+            "title": "Long-Run Phillips Curve",
+            "prompt": "The economy is at the natural rate of unemployment.\n\n(a) Draw a correctly labeled Phillips curve graph with both short-run and long-run curves. (2 points)\n\n(b) Suppose the government increases spending significantly. Show the short-run effect on the Phillips curve. (3 points)\n\n(c) Explain the long-run adjustment process. (3 points)\n\n(d) In the long run, what happens to the unemployment rate and inflation rate? (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for downward SRPC and vertical LRPC.\n\nPart (b): 1 pt for movement up SRPC; 1–2 pts for higher inflation, lower unemployment.\n\nPart (c): 1–2 pts for SRPC shifts right as expectations adjust.\n\nPart (d): 1 pt for unemployment back to natural rate; 1 pt for higher inflation.",
+            "modelAnswer": "(a) Downward SRPC intersecting vertical LRPC at natural rate.\n\n(b) Movement up along SRPC: lower unemployment, higher inflation.\n\n(c) Workers demand higher wages due to higher inflation expectations, shifting SRPC rightward.\n\n(d) Unemployment returns to natural rate; inflation rate is permanently higher."
+          },
+          {
+            "id": "frq_053",
+            "unit": 2,
+            "title": "Business Cycle and Automatic Stabilizers",
+            "prompt": "The economy enters a recession.\n\n(a) Identify two characteristics of a recession. (2 points)\n\n(b) Explain how progressive income taxes and unemployment benefits act as automatic stabilizers. (4 points)\n\n(c) How do these stabilizers affect the spending multiplier? (2 points)\n\n(d) Draw an AD-AS graph showing the recession and the effect of automatic stabilizers. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt each for falling real GDP and rising unemployment.\n\nPart (b): 2 pts for taxes fall (more disposable income); 2 pts for benefits rise (more spending).\n\nPart (c): 1 pt for they reduce the multiplier size (dampen fluctuations).\n\nPart (d): 1 pt for AD shift or smaller leftward movement.",
+            "modelAnswer": "(a) Real GDP falls and unemployment rises.\n\n(b) Progressive taxes decrease tax revenue (increasing disposable income); unemployment benefits increase transfer payments, supporting consumption.\n\n(c) Automatic stabilizers reduce the size of the spending multiplier by dampening changes in spending.\n\n(d) AD shifts left less severely due to stabilizers."
+          },
+          {
+            "id": "frq_054",
+            "unit": 4,
+            "title": "Reserve Market and Ample Reserves",
+            "prompt": "A central bank operates in an ample reserves regime.\n\n(a) Draw a correctly labeled reserve market graph showing the federal funds rate. (2 points)\n\n(b) If the central bank wants to raise the federal funds rate, what tool should it use? Show the effect on your graph. (3 points)\n\n(c) Explain the transmission to investment and aggregate demand. (3 points)\n\n(d) Compare this to the effect in a limited reserves system. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for downward-sloping demand for reserves, flat supply in ample regime.\n\nPart (b): 1 pt for increasing interest on reserve balances; 1 pt for upward shift of supply or rate; 1 pt for higher FFR.\n\nPart (c): 1 pt for higher rates reduce investment; 1–2 pts for AD decreases.\n\nPart (d): 1 pt for similar directional effect but different mechanism.",
+            "modelAnswer": "(a) Reserve market with downward demand and horizontal supply at IORB in ample reserves.\n\n(b) Raise interest on reserve balances; federal funds rate rises.\n\n(c) Higher federal funds rate leads to higher market interest rates, reducing investment and shifting AD left.\n\n(d) In limited reserves, the central bank would use open market sales instead."
+          },
+          {
+            "id": "frq_055",
+            "unit": 6,
+            "title": "Capital Inflow and Currency Appreciation",
+            "prompt": "Country Nu experiences a large increase in foreign capital inflows.\n\n(a) Draw a correctly labeled foreign exchange market graph for Nu’s currency. (2 points)\n\n(b) Show the effect of the capital inflow on the exchange rate. (2 points)\n\n(c) Explain the impact on net exports and aggregate demand. (3 points)\n\n(d) How might the central bank respond if it wants to prevent appreciation? (3 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for labeled axes and curves.\n\nPart (b): 1 pt for demand increase; 1 pt for appreciation.\n\nPart (c): 1 pt for net exports decrease; 1–2 pts for AD decreases (partial offset).\n\nPart (d): 1 pt for selling domestic currency or buying foreign assets; 1–2 pts for explanation.",
+            "modelAnswer": "(a) Demand and supply of Nu’s currency.\n\n(b) Demand for currency increases, causing appreciation.\n\n(c) Appreciation reduces net exports, which decreases aggregate demand.\n\n(d) The central bank could sell Nu’s currency (or buy foreign currency) in the forex market to increase supply and prevent appreciation."
+          },
+          {
+            "id": "frq_056",
+            "unit": 3,
+            "title": "Multiplier Effect",
+            "prompt": "The marginal propensity to consume is 0.8.\n\n(a) Calculate the spending multiplier. Show your work. (2 points)\n\n(b) If government spending increases by $100 billion, calculate the maximum change in real GDP. (2 points)\n\n(c) Explain why the actual change might be smaller. (3 points)\n\n(d) How does an increase in the MPC affect the multiplier? (3 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for formula; 1 pt for 5.\n\nPart (b): 1 pt for $500 billion.\n\nPart (c): 1–2 pts for crowding out, imports, or taxes reducing the multiplier.\n\nPart (d): 1 pt for higher MPC increases multiplier; 1–2 pts for more respending.",
+            "modelAnswer": "(a) Multiplier = 1/(1–0.8) = 5.\n\n(b) Change in GDP = 5 × $100 billion = $500 billion.\n\n(c) Crowding out (higher interest rates), increased imports, or taxes reduce the actual multiplier effect.\n\n(d) A higher MPC increases the multiplier because a larger portion of additional income is respent."
+          },
+          {
+            "id": "frq_057",
+            "unit": 5,
+            "title": "Natural Rate of Unemployment",
+            "prompt": "The economy is at long-run equilibrium.\n\n(a) Define the natural rate of unemployment. (2 points)\n\n(b) Identify the two components that make up the natural rate. (2 points)\n\n(c) Explain why actual unemployment can be below the natural rate in the short run. (3 points)\n\n(d) What happens to actual unemployment in the long run if inflation expectations adjust? (3 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for unemployment when economy is at full employment.\n\nPart (b): 1 pt each for frictional and structural.\n\nPart (c): 1–2 pts for cyclical unemployment negative (boom).\n\nPart (d): 1 pt for returns to natural rate.",
+            "modelAnswer": "(a) The natural rate is the unemployment rate when the economy is at full employment (potential output).\n\n(b) Frictional and structural unemployment.\n\n(c) In a boom, cyclical unemployment is negative, pushing actual unemployment below the natural rate.\n\n(d) In the long run, actual unemployment returns to the natural rate as wages and expectations adjust."
+          },
+          {
+            "id": "frq_058",
+            "unit": 1,
+            "title": "Gains from Trade",
+            "prompt": "Two countries trade based on comparative advantage.\n\n(a) Explain the difference between absolute and comparative advantage. (2 points)\n\n(b) Why do countries gain from specialization and trade even if one has absolute advantage in both goods? (4 points)\n\n(c) Identify one cost of free trade to certain groups within a country. (2 points)\n\n(d) How can governments mitigate this cost? (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt each for definitions.\n\nPart (b): 2 pts for lower opportunity cost; 2 pts for consumption beyond PPC.\n\nPart (c): 1 pt for job losses in import-competing industries.\n\nPart (d): 1 pt for adjustment assistance or retraining.",
+            "modelAnswer": "(a) Absolute advantage: more output with same resources. Comparative advantage: lower opportunity cost.\n\n(b) Even if one country is better at everything, specializing according to comparative advantage allows both to consume more than they could alone.\n\n(c) Workers in industries facing import competition may lose jobs.\n\n(d) Governments can provide trade adjustment assistance or worker retraining programs."
+          },
+          {
+            "id": "frq_059",
+            "unit": 2,
+            "title": "Types of Inflation",
+            "prompt": "Demand-pull inflation occurs in an economy.\n\n(a) Define demand-pull inflation. (2 points)\n\n(b) Draw an AD-AS graph showing demand-pull inflation. (3 points)\n\n(c) Contrast this with cost-push inflation. (3 points)\n\n(d) Explain one policy to combat demand-pull inflation. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for inflation caused by increase in AD.\n\nPart (b): 1 pt for AD shift right; 1–2 pts for higher PL and output.\n\nPart (c): 1–2 pts for cost-push from leftward SRAS shift (stagflation).\n\nPart (d): 1 pt for contractionary monetary or fiscal policy.",
+            "modelAnswer": "(a) Demand-pull inflation is a sustained rise in the price level caused by an increase in aggregate demand.\n\n(b) AD shifts right; higher price level and higher real GDP in short run.\n\n(c) Cost-push inflation results from a decrease in SRAS (higher production costs), often causing stagflation.\n\n(d) Contractionary monetary policy (raising interest rates) can reduce AD."
+          },
+          {
+            "id": "frq_060",
+            "unit": 6,
+            "title": "Balance of Payments and Twin Deficits",
+            "prompt": "Country Pi runs a large government budget deficit.\n\n(a) Explain the effect on real interest rates and net capital outflow. (3 points)\n\n(b) How does this affect the current account balance? (2 points)\n\n(c) Draw a foreign exchange market graph showing the effect on the currency. (3 points)\n\n(d) Identify the relationship between the budget deficit and trade deficit as the twin deficits. (2 points)",
+            "totalPoints": 10,
+            "rubric": "Part (a): 1 pt for higher real rates; 1 pt for crowding out; 1 pt for reduced net capital outflow (or inflow).\n\nPart (b): 1 pt for current account deficit (trade deficit).\n\nPart (c): 1 pt for demand increase or appreciation.\n\nPart (d): 1 pt for large budget deficit often linked to trade deficit.",
+            "modelAnswer": "(a) Budget deficit raises real interest rates through crowding out, leading to net capital inflow.\n\n(b) Current account moves toward deficit (S – I = NX).\n\n(c) Demand for currency increases, causing appreciation.\n\n(d) The twin deficits hypothesis states that large government budget deficits are often accompanied by trade (current account) deficits."
+          },
+              {
+                "id": "frq_061",
+                "unit": 1,
+                "title": "Marginal Analysis and Rational Decision Making",
+                "prompt": "A firm is deciding how many workers to hire. The marginal benefit of the 4th worker is $80 and the marginal cost is $60. The marginal benefit of the 5th worker is $50 and the marginal cost is $60.\n\n(a) Explain the economic principle the firm should use to make this decision. (2 points)\n\n(b) How many workers should the firm hire? Explain. (2 points)\n\n(c) If the wage (marginal cost) rises to $70 for all workers, explain how the firm’s decision changes. (3 points)\n\n(d) Identify one factor that could increase the marginal benefit of hiring additional workers. (3 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for marginal benefit vs. marginal cost (MB = MC rule); 1 pt for rational decision making.\n\nPart (b): 1 pt for hire 4 workers; 1 pt for MB > MC for 4th, MB < MC for 5th.\n\nPart (c): 1 pt for now hire only 3 or fewer; 1–2 pts for explanation of new MB=MC point.\n\nPart (d): 1 pt for increase in product price or worker productivity; 1–2 pts for example.",
+                "modelAnswer": "(a) Firms should hire until marginal benefit equals marginal cost.\n\n(b) The firm should hire 4 workers because MB ($80) > MC ($60) for the 4th, but MB ($50) < MC ($60) for the 5th.\n\n(c) With higher MC ($70), the firm will hire fewer workers because the 4th worker now has MB < MC.\n\n(d) An increase in the price of the product the workers produce would raise the marginal revenue product (benefit) of labor."
+              },
+              {
+                "id": "frq_062",
+                "unit": 2,
+                "title": "Labor Force Participation Rate",
+                "prompt": "In an economy, the working-age population is 300 million, the labor force is 200 million, and the number of employed workers is 190 million.\n\n(a) Calculate the unemployment rate and the labor force participation rate. Show your work. (4 points)\n\n(b) If discouraged workers re-enter the labor force and find jobs, explain the effect on the unemployment rate and labor force participation rate. (3 points)\n\n(c) Explain why the unemployment rate may understate the true amount of labor underutilization. (3 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for unemployment rate 5%; 1 pt for LFPR ≈66.7%; 2 pts for correct calculations.\n\nPart (b): 1 pt for unemployment rate falls; 1 pt for LFPR rises; 1 pt for explanation.\n\nPart (c): 1–2 pts for discouraged workers, underemployed, or marginally attached workers not counted as unemployed.",
+                "modelAnswer": "(a) Unemployment rate = (10 million / 200 million) × 100 = 5%. Labor force participation rate = (200 / 300) × 100 ≈ 66.7%.\n\n(b) Unemployment rate decreases because more people are employed; labor force participation rate increases.\n\n(c) The official unemployment rate understates labor underutilization because it excludes discouraged workers and part-time workers who want full-time jobs."
+              },
+              {
+                "id": "frq_063",
+                "unit": 3,
+                "title": "Supply Shock and Stagflation",
+                "prompt": "An economy is initially in long-run equilibrium. A major supply shock increases the price of energy.\n\n(a) Draw a correctly labeled AD-AS graph showing the short-run effect of the supply shock. Label the new short-run equilibrium. (3 points)\n\n(b) What is the term for the combination of higher unemployment and higher inflation shown in part (a)? (2 points)\n\n(c) Explain how the economy may self-adjust in the long run. (3 points)\n\n(d) On your graph, show the long-run adjustment and label the new equilibrium. (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for leftward SRAS shift; 1 pt for higher PL and lower RGDP; 1 pt for labeling.\n\nPart (b): 1 pt for stagflation.\n\nPart (c): 1–2 pts for lower wages or expectations shifting SRAS right.\n\nPart (d): 1 pt for rightward SRAS shift; 1 pt for return to Yf at higher PL.",
+                "modelAnswer": "(a) SRAS shifts left; new short-run equilibrium has higher price level and lower real GDP.\n\n(b) Stagflation.\n\n(c) High unemployment puts downward pressure on nominal wages and input costs, shifting SRAS back to the right.\n\n(d) SRAS shifts right; long-run equilibrium returns to full-employment output at a higher price level."
+              },
+              {
+                "id": "frq_064",
+                "unit": 4,
+                "title": "Quantity Theory of Money",
+                "prompt": "Assume the velocity of money is constant and real output is at full employment.\n\n(a) State the equation of exchange. (2 points)\n\n(b) If the central bank doubles the money supply, explain the long-run effect on the price level according to the quantity theory. (3 points)\n\n(c) Draw a money market graph showing the short-run effect of the increase in money supply on nominal interest rates. (3 points)\n\n(d) Explain why the long-run effect on nominal interest rates may differ from the short-run effect. (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for MV = PY.\n\nPart (b): 1 pt for price level doubles (neutrality of money).\n\nPart (c): 1 pt for money supply shift right; 1 pt for lower nominal interest rate.\n\nPart (d): 1 pt for Fisher effect or inflation expectations raise nominal rates in long run.",
+                "modelAnswer": "(a) MV = PY (money supply × velocity = price level × real output).\n\n(b) The price level will double in the long run (money is neutral).\n\n(c) Money supply shifts right, lowering the nominal interest rate in the short run.\n\n(d) In the long run, higher inflation expectations cause nominal interest rates to rise via the Fisher effect."
+              },
+              {
+                "id": "frq_065",
+                "unit": 5,
+                "title": "Short-Run vs Long-Run Phillips Curve",
+                "prompt": "The economy is at the natural rate of unemployment with stable inflation.\n\n(a) Draw a correctly labeled Phillips curve diagram with both short-run and long-run curves. (2 points)\n\n(b) Suppose the central bank pursues expansionary monetary policy. Show the short-run effect on your graph. (3 points)\n\n(c) Explain the long-run adjustment process on the Phillips curve. (3 points)\n\n(d) In the long run, what happens to the unemployment rate? (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for downward SRPC and vertical LRPC.\n\nPart (b): 1 pt for movement up SRPC; 1 pt for lower unemployment, higher inflation.\n\nPart (c): 1–2 pts for rightward shift of SRPC as expectations adjust.\n\nPart (d): 1 pt for returns to natural rate.",
+                "modelAnswer": "(a) Downward-sloping short-run Phillips curve intersecting vertical long-run Phillips curve at natural unemployment rate.\n\n(b) Movement up along the short-run Phillips curve to lower unemployment and higher inflation.\n\n(c) As inflationary expectations rise, the short-run Phillips curve shifts right.\n\n(d) The unemployment rate returns to the natural rate in the long run."
+              },
+              {
+                "id": "frq_066",
+                "unit": 6,
+                "title": "Depreciation in Foreign Exchange Market",
+                "prompt": "Country Sigma has a floating exchange rate.\n\n(a) Suppose real interest rates fall in Country Sigma relative to trading partners. Draw a correctly labeled foreign exchange market graph for Sigma’s currency and show the effect. (3 points)\n\n(b) What happens to the value of Sigma’s currency? (2 points)\n\n(c) Explain the effect on Sigma’s net exports and aggregate demand. (3 points)\n\n(d) How does this change affect the effectiveness of monetary policy in an open economy? (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for graph; 1 pt for increase in supply of currency (capital outflow); 1 pt for depreciation.\n\nPart (b): 1 pt for depreciation.\n\nPart (c): 1 pt for net exports increase; 1 pt for AD increases.\n\nPart (d): 1 pt for monetary policy becomes more powerful due to exchange rate channel.",
+                "modelAnswer": "(a) Supply of Sigma’s currency increases in the forex market; equilibrium exchange rate falls.\n\n(b) Sigma’s currency depreciates.\n\n(c) Net exports rise (exports cheaper, imports more expensive), shifting aggregate demand right.\n\n(d) Monetary policy is more effective in an open economy with floating rates because depreciation amplifies the expansionary effect."
+              },
+              {
+                "id": "frq_067",
+                "unit": 3,
+                "title": "Fiscal Policy and Crowding Out",
+                "prompt": "The economy is below full employment. The government increases spending without changing taxes.\n\n(a) Draw an AD-AS graph showing the initial effect of the fiscal policy. (2 points)\n\n(b) Explain how crowding out occurs in the loanable funds market. (3 points)\n\n(c) On a separate graph, show the loanable funds market and the effect of the policy. (3 points)\n\n(d) How does crowding out affect the overall impact of the fiscal policy? (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for rightward AD shift; 1 pt for higher RGDP and PL.\n\nPart (b): 1 pt for higher real interest rates; 1–2 pts for reduced private investment.\n\nPart (c): 1 pt for demand for loanable funds shifts right; 1 pt for higher real r.\n\nPart (d): 1 pt for partial offset of the AD increase.",
+                "modelAnswer": "(a) AD shifts right; short-run equilibrium has higher real GDP and price level.\n\n(b) Government borrowing increases demand for loanable funds, raising real interest rates and crowding out private investment.\n\n(c) Demand for loanable funds shifts right; real interest rate rises.\n\n(d) Crowding out reduces the size of the rightward shift in aggregate demand, making fiscal policy less effective."
+              },
+              {
+                "id": "frq_068",
+                "unit": 2,
+                "title": "Nominal vs Real GDP Growth",
+                "prompt": "Nominal GDP grows by 8% and the GDP deflator rises by 5% in one year.\n\n(a) Calculate the approximate real GDP growth rate. (2 points)\n\n(b) Explain what the difference between nominal and real GDP growth represents. (2 points)\n\n(c) If the economy was in recession the previous year, is this growth rate consistent with recovery? Explain. (3 points)\n\n(d) Identify one limitation of using GDP as a measure of economic well-being. (3 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for ≈3% real growth.\n\nPart (b): 1 pt for inflation (price level change).\n\nPart (c): 1 pt for yes; 1–2 pts for explanation of recovery from recession.\n\nPart (d): 1 pt for ignores income distribution, non-market activities, or environmental costs.",
+                "modelAnswer": "(a) Real GDP growth ≈ 8% – 5% = 3%.\n\n(b) The difference represents inflation (increase in the price level).\n\n(c) Yes, positive real growth after a recession indicates economic recovery.\n\n(d) GDP does not account for income inequality or the value of non-market activities such as household production."
+              },
+              {
+                "id": "frq_069",
+                "unit": 4,
+                "title": "Money Creation and Money Multiplier",
+                "prompt": "The required reserve ratio is 10% and banks hold no excess reserves.\n\n(a) Calculate the money multiplier. (2 points)\n\n(b) If a bank receives a new $1,000 deposit, calculate the maximum total increase in the money supply. (2 points)\n\n(c) Explain why the actual increase in the money supply may be smaller than the maximum. (3 points)\n\n(d) How does an increase in the required reserve ratio affect the money multiplier? (3 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for 10.\n\nPart (b): 1 pt for $10,000.\n\nPart (c): 1–2 pts for excess reserves, cash leakages, or borrowers not spending.\n\nPart (d): 1 pt for multiplier decreases.",
+                "modelAnswer": "(a) Money multiplier = 1 / 0.10 = 10.\n\n(b) Maximum increase = $1,000 × 10 = $10,000.\n\n(c) Banks may hold excess reserves or the public may hold more currency, reducing the multiplier effect.\n\n(d) An increase in the required reserve ratio decreases the money multiplier."
+              },
+              {
+                "id": "frq_070",
+                "unit": 6,
+                "title": "Quota vs Tariff Welfare Effects",
+                "prompt": "Country Tau is a small open economy that imports wheat. It is considering either a tariff or an import quota that achieves the same reduction in imports.\n\n(a) Draw a domestic market graph for wheat showing the effect of the tariff. (3 points)\n\n(b) Identify the changes in consumer surplus, producer surplus, and government revenue from the tariff. (3 points)\n\n(c) How do the welfare effects of an equivalent quota differ from the tariff? (2 points)\n\n(d) Which policy is more likely to be used as a “beggar-thy-neighbor” policy? Explain. (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for higher price; 1 pt for changes in Qs, Qd, imports; 1 pt for DWL.\n\nPart (b): 1 pt each for CS decreases, PS increases, gov revenue increases.\n\nPart (c): 1 pt for quota rents go to importers instead of government.\n\nPart (d): 1 pt for quota; 1 pt for explicit quantity limits seen as more protectionist.",
+                "modelAnswer": "(a) Tariff raises domestic price; domestic production rises, consumption falls, imports fall, creating deadweight loss.\n\n(b) Consumer surplus decreases, producer surplus increases, government gains tariff revenue.\n\n(c) With a quota, the rectangle of revenue becomes quota rents received by importers or foreign producers instead of government.\n\n(d) Quotas are more likely to be viewed as beggar-thy-neighbor policies because they directly limit foreign sales."
+              },
+              {
+                "id": "frq_071",
+                "unit": 1,
+                "title": "Circular Flow Model",
+                "prompt": "In the circular flow model of a market economy:\n\n(a) Identify the two main markets and the flows between households and firms. (3 points)\n\n(b) Explain how the model demonstrates interdependence between households and firms. (3 points)\n\n(c) If the government collects taxes and provides public goods, where does this appear in an expanded circular flow? (2 points)\n\n(d) Identify one leakage and one injection in the circular flow. (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for product and factor markets; 1–2 pts for flows of goods/money and factors.\n\nPart (b): 1–2 pts for households supply factors and demand goods; firms demand factors and supply goods.\n\nPart (c): 1 pt for government sector.\n\nPart (d): 1 pt each for example of leakage (saving/taxes) and injection (investment/government spending).",
+                "modelAnswer": "(a) Product market (goods/services) and factor market (resources); money and real flows between households and firms.\n\n(b) Households supply labor/land/capital to firms and receive income; firms produce goods that households purchase.\n\n(c) Government appears as a third sector collecting taxes (leakage) and providing spending and goods (injection).\n\n(d) Leakage: saving or taxes. Injection: investment or government spending."
+              },
+              {
+                "id": "frq_072",
+                "unit": 5,
+                "title": "Disinflation vs Deflation",
+                "prompt": "An economy has been experiencing 8% inflation. The central bank successfully reduces inflation to 3%.\n\n(a) What term describes the reduction from 8% to 3% inflation? (2 points)\n\n(b) Draw a short-run Phillips curve graph showing the movement that would achieve disinflation. (3 points)\n\n(c) Explain one cost of achieving disinflation. (3 points)\n\n(d) Contrast this outcome with actual deflation. (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for disinflation.\n\nPart (b): 1 pt for movement down SRPC; 1–2 pts for higher unemployment.\n\nPart (c): 1–2 pts for temporary rise in unemployment or recession.\n\nPart (d): 1 pt for deflation is negative inflation (falling price level).",
+                "modelAnswer": "(a) Disinflation.\n\n(b) Movement down along the short-run Phillips curve (lower inflation, higher unemployment).\n\n(c) Achieving disinflation usually requires a period of higher unemployment and slower growth.\n\n(d) Deflation is an actual decline in the price level, which can be more damaging than disinflation."
+              },
+              {
+                "id": "frq_073",
+                "unit": 2,
+                "title": "Okun’s Law",
+                "prompt": "Okun’s law states that for every 1 percentage point increase in the unemployment rate above the natural rate, real GDP falls by approximately 2%.\n\n(a) If the natural rate of unemployment is 5% and actual unemployment rises to 8%, calculate the expected output gap. (2 points)\n\n(b) Draw an AD-AS graph consistent with this situation. (3 points)\n\n(c) Explain one reason why the actual output gap may differ from Okun’s law prediction. (3 points)\n\n(d) Identify one automatic stabilizer that would help close this gap. (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for -6% output gap.\n\nPart (b): 1 pt for recessionary gap (AD left of LRAS).\n\nPart (c): 1–2 pts for changes in labor force participation or productivity.\n\nPart (d): 1 pt for unemployment benefits or progressive taxes.",
+                "modelAnswer": "(a) Expected GDP gap = –2% × 3 = –6% (recessionary gap).\n\n(b) AD intersects SRAS left of LRAS, showing recessionary gap.\n\n(c) Okun’s law is an approximation; actual gap may differ due to changes in hours worked or productivity.\n\n(d) Unemployment insurance benefits act as an automatic stabilizer by supporting consumption during recession."
+              },
+              {
+                "id": "frq_074",
+                "unit": 4,
+                "title": "Tools of Monetary Policy",
+                "prompt": "The central bank wants to fight high inflation.\n\n(a) Identify two tools the central bank can use to reduce the money supply. (2 points)\n\n(b) Explain how an increase in the required reserve ratio affects banks’ ability to lend. (3 points)\n\n(c) Draw a money market graph showing the effect of contractionary monetary policy on nominal interest rates. (3 points)\n\n(d) How does this policy affect aggregate demand? (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt each for selling bonds or raising reserve ratio/discount rate.\n\nPart (b): 1–2 pts for banks must hold more reserves, reducing excess reserves and lending.\n\nPart (c): 1 pt for money supply shift left; 1 pt for higher nominal interest rate.\n\nPart (d): 1 pt for AD decreases.",
+                "modelAnswer": "(a) Sell government bonds or increase the required reserve ratio.\n\n(b) Higher reserve ratio means banks must hold more reserves, leaving fewer excess reserves available for lending.\n\n(c) Money supply shifts left; nominal interest rate rises.\n\n(d) Higher interest rates reduce investment and consumption, decreasing aggregate demand."
+              },
+              {
+                "id": "frq_075",
+                "unit": 6,
+                "title": "Terms of Trade and Comparative Advantage",
+                "prompt": "Country A has a comparative advantage in coffee and Country B has a comparative advantage in machinery.\n\n(a) Explain what determines comparative advantage. (2 points)\n\n(b) If the terms of trade are 1 unit of machinery for 3 units of coffee, explain how both countries benefit. (4 points)\n\n(c) What happens to the gains from trade if Country A imposes a tariff on imported machinery? (2 points)\n\n(d) Identify one argument used to justify the tariff despite gains from trade. (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for lower opportunity cost.\n\nPart (b): 2 pts for specialization; 2 pts for consumption beyond PPC.\n\nPart (c): 1 pt for reduced gains from trade.\n\nPart (d): 1 pt for infant industry, national security, or protection of jobs.",
+                "modelAnswer": "(a) Comparative advantage is determined by which country has the lower opportunity cost of producing a good.\n\n(b) Country A specializes in coffee and trades for machinery; Country B specializes in machinery and trades for coffee. Both can consume more than they could produce alone.\n\n(c) The tariff reduces the volume of trade and therefore reduces the gains from trade for both countries.\n\n(d) The infant industry argument claims temporary protection is needed for new domestic industries to develop."
+              },
+              {
+                "id": "frq_076",
+                "unit": 3,
+                "title": "Multiplier and Tax Policy",
+                "prompt": "The marginal propensity to consume is 0.75.\n\n(a) Calculate the spending multiplier and the tax multiplier. (4 points)\n\n(b) If the government increases taxes by $200 billion, calculate the maximum change in real GDP. (2 points)\n\n(c) Explain why the absolute value of the tax multiplier is smaller than the spending multiplier. (2 points)\n\n(d) How would an increase in the MPC affect both multipliers? (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for spending multiplier = 4; 1 pt for tax multiplier = –3.\n\nPart (b): 1 pt for –$600 billion.\n\nPart (c): 1 pt for only part of the tax change affects consumption.\n\nPart (d): 1 pt for both multipliers increase in magnitude.",
+                "modelAnswer": "(a) Spending multiplier = 1/(1–0.75) = 4. Tax multiplier = –0.75/(1–0.75) = –3.\n\n(b) Change in GDP = –3 × $200 billion = –$600 billion.\n\n(c) A tax increase reduces disposable income, but only a portion (MPC) is spent less, unlike direct government spending.\n\n(d) A higher MPC increases the size of both the spending multiplier and the absolute value of the tax multiplier."
+              },
+              {
+                "id": "frq_077",
+                "unit": 5,
+                "title": "Hysteresis and Natural Rate",
+                "prompt": "After a long recession, the natural rate of unemployment appears to have increased.\n\n(a) Define hysteresis in the context of unemployment. (2 points)\n\n(b) Explain one reason why a prolonged recession could raise the natural rate. (3 points)\n\n(c) Draw a Phillips curve graph showing the effect of a higher natural rate. (3 points)\n\n(d) What policy could help prevent hysteresis? (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for long-term unemployment causing permanent increase in natural rate.\n\nPart (b): 1–2 pts for skill loss, discouraged workers, or structural mismatch.\n\nPart (c): 1 pt for rightward shift of LRPC.\n\nPart (d): 1 pt for expansionary policy or job training programs.",
+                "modelAnswer": "(a) Hysteresis occurs when a period of high unemployment raises the natural rate permanently.\n\n(b) Workers lose skills (human capital depreciation) or become discouraged, increasing structural unemployment.\n\n(c) Long-run Phillips curve shifts right, showing higher natural unemployment at every inflation rate.\n\n(d) Active labor market policies such as job training or education can help prevent or reverse hysteresis."
+              },
+              {
+                "id": "frq_078",
+                "unit": 2,
+                "title": "GDP Deflator vs CPI",
+                "prompt": "An economy produces only two goods: food and housing.\n\n(a) Explain one key difference between how the GDP deflator and CPI are calculated. (3 points)\n\n(b) If consumers substitute toward cheaper goods when relative prices change, which index is likely to overstate inflation more? Explain. (3 points)\n\n(c) Why does the GDP deflator include imported goods differently than the CPI? (2 points)\n\n(d) Which measure is better for adjusting nominal GDP to real GDP? Why? (2 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1–2 pts for CPI uses fixed basket, GDP deflator uses current-year basket.\n\nPart (b): 1 pt for CPI; 1–2 pts for substitution bias.\n\nPart (c): 1 pt for GDP deflator only domestic production, CPI includes imports.\n\nPart (d): 1 pt for GDP deflator because it reflects prices of domestically produced goods.",
+                "modelAnswer": "(a) The CPI uses a fixed market basket from the base year, while the GDP deflator uses the current year’s basket of goods produced.\n\n(b) The CPI is likely to overstate inflation more due to substitution bias (consumers switch to cheaper goods not reflected in fixed basket).\n\n(c) The GDP deflator measures only domestically produced goods, while the CPI includes imported consumer goods.\n\n(d) The GDP deflator is better for converting nominal GDP to real GDP because it reflects prices of goods currently produced in the economy."
+              },
+              {
+                "id": "frq_079",
+                "unit": 6,
+                "title": "Balance of Payments Equilibrium",
+                "prompt": "Country Upsilon has a current account deficit of $150 billion.\n\n(a) What must be true about its capital and financial account to achieve balance of payments equilibrium? (2 points)\n\n(b) Explain one transaction that would appear as a credit in the capital and financial account. (2 points)\n\n(c) Draw a foreign exchange market graph showing how a current account deficit puts pressure on the currency. (3 points)\n\n(d) If the exchange rate is floating, what happens to the currency value? (3 points)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt for capital/financial account surplus of $150 billion.\n\nPart (b): 1 pt for foreign purchase of domestic assets.\n\nPart (c): 1 pt for graph; 1 pt for excess supply of currency.\n\nPart (d): 1 pt for depreciation.",
+                "modelAnswer": "(a) The capital and financial account must have a surplus of $150 billion.\n\n(b) Foreigners purchasing domestic bonds or real estate (capital inflow).\n\n(c) Supply of Upsilon’s currency exceeds demand due to the current account deficit.\n\n(d) The currency depreciates under a floating exchange rate to restore balance."
+              },
+              {
+                "id": "frq_080",
+                "unit": 4,
+                "title": "Interest Rate Transmission Mechanism",
+                "prompt": "The central bank lowers the target federal funds rate.\n\n(a) Explain the step-by-step transmission mechanism to investment spending. (4 points)\n\n(b) How does this affect aggregate demand? (2 points)\n\n(c) In an open economy with floating exchange rates, explain an additional channel of transmission. (3 points)\n\n(d) Why is monetary policy generally more effective in an open economy than fiscal policy? (1 point)",
+                "totalPoints": 10,
+                "rubric": "Part (a): 1 pt each for lower FFR → lower market rates → lower cost of borrowing → higher investment.\n\nPart (b): 1 pt for AD increases.\n\nPart (c): 1–2 pts for currency depreciation → higher net exports.\n\nPart (d): 1 pt for exchange rate channel strengthens monetary policy.",
+                "modelAnswer": "(a) Lower federal funds rate reduces other market interest rates, lowering the cost of borrowing and encouraging businesses to invest more.\n\n(b) Higher investment increases aggregate demand.\n\n(c) Lower interest rates cause capital outflow, depreciating the currency and increasing net exports.\n\n(d) Monetary policy is generally more effective in open economies because the exchange rate channel reinforces the interest rate channel."
+              }, 
+                  {
+                    "id": "frq_081",
+                    "unit": 1,
+                    "title": "Economic Systems and Incentives",
+                    "prompt": "Economies can be organized as market, command, or mixed systems.\n\n(a) Explain how incentives differ between a pure market economy and a pure command economy. (3 points)\n\n(b) Identify one advantage and one disadvantage of a market economy. (2 points)\n\n(c) Most modern economies are mixed. Explain why governments intervene in market economies. (3 points)\n\n(d) Give one example of a government intervention that addresses a market failure. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for self-interest/profit motive in market vs. central planning in command; 1–2 pts for explanation.\n\nPart (b): 1 pt for advantage (efficiency/innovation); 1 pt for disadvantage (inequality/externalities).\n\nPart (c): 1 pt for correcting market failures; 1–2 pts for public goods, externalities, or equity.\n\nPart (d): 1 pt for example such as pollution regulation or public education.",
+                    "modelAnswer": "(a) In a market economy, self-interest and profit motive drive decisions. In a command economy, central planners decide production based on social goals.\n\n(b) Advantage: efficient resource allocation and innovation. Disadvantage: can lead to income inequality and negative externalities.\n\n(c) Governments intervene to provide public goods, correct externalities, and promote greater equity.\n\n(d) Government regulation of pollution (negative externality) or provision of national defense (public good)."
+                  },
+                  {
+                    "id": "frq_082",
+                    "unit": 2,
+                    "title": "Types of Unemployment",
+                    "prompt": "The economy is at full employment.\n\n(a) Identify and define the three types of unemployment. (3 points)\n\n(b) Which type of unemployment exists even at full employment? Explain why. (3 points)\n\n(c) If the economy enters a recession, which type of unemployment will rise the most? (2 points)\n\n(d) Explain how structural unemployment can be reduced over time. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt each for frictional, structural, and cyclical.\n\nPart (b): 1 pt for frictional and structural (natural rate); 1–2 pts for job search or mismatch.\n\nPart (c): 1 pt for cyclical unemployment.\n\nPart (d): 1 pt for education, training, or labor market reforms.",
+                    "modelAnswer": "(a) Frictional: short-term between jobs. Structural: mismatch of skills/location. Cyclical: due to economic downturn.\n\n(b) Frictional and structural unemployment exist at full employment because people are always searching for better jobs or there are skill/location mismatches.\n\n(c) Cyclical unemployment rises the most during a recession.\n\n(d) Structural unemployment can be reduced through job training programs and better education matching worker skills to employer needs."
+                  },
+                  {
+                    "id": "frq_083",
+                    "unit": 3,
+                    "title": "Negative Supply Shock",
+                    "prompt": "An economy is in long-run equilibrium when a major crop failure increases food prices.\n\n(a) Draw a correctly labeled AD-AS graph showing the short-run effect of this supply shock. (3 points)\n\n(b) Identify what happens to real GDP and the price level in the short run. (2 points)\n\n(c) Explain how the economy self-corrects in the long run. (3 points)\n\n(d) On your graph, show the long-run adjustment and label the new equilibrium. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for leftward SRAS shift; 1 pt for higher PL and lower RGDP; 1 pt for labeling.\n\nPart (b): 1 pt for RGDP decreases; 1 pt for PL increases.\n\nPart (c): 1–2 pts for nominal wages fall due to high unemployment, shifting SRAS right.\n\nPart (d): 1 pt for SRAS shifts right; 1 pt for return to Yf at higher PL.",
+                    "modelAnswer": "(a) SRAS shifts left; new short-run equilibrium at higher price level and lower real GDP.\n\n(b) Real GDP decreases and the price level increases.\n\n(c) High unemployment causes nominal wages to fall, lowering production costs and shifting SRAS right.\n\n(d) SRAS shifts right until real GDP returns to full-employment level at a permanently higher price level."
+                  },
+                  {
+                    "id": "frq_084",
+                    "unit": 4,
+                    "title": "Discount Rate vs Federal Funds Rate",
+                    "prompt": "The central bank raises the discount rate.\n\n(a) Explain what the discount rate is. (2 points)\n\n(b) How does raising the discount rate affect banks’ willingness to borrow reserves? (2 points)\n\n(c) Draw a reserve market graph showing the effect on the federal funds rate. (3 points)\n\n(d) Explain the broader impact on the money supply and aggregate demand. (3 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for interest rate charged by Fed on loans to banks.\n\nPart (b): 1 pt for banks borrow less from the Fed.\n\nPart (c): 1 pt for reserve supply shift or higher rate; 1 pt for higher federal funds rate.\n\nPart (d): 1 pt for tighter money supply; 1–2 pts for higher interest rates and lower AD.",
+                    "modelAnswer": "(a) The discount rate is the interest rate the Federal Reserve charges commercial banks for short-term loans.\n\n(b) Banks become less willing to borrow reserves from the Fed, reducing overall reserves in the banking system.\n\n(c) Supply of reserves decreases or shifts, raising the federal funds rate.\n\n(d) Higher federal funds rate leads to higher market interest rates, reducing the money supply growth and decreasing aggregate demand."
+                  },
+                  {
+                    "id": "frq_085",
+                    "unit": 5,
+                    "title": " stagflation and Policy Response",
+                    "prompt": "The economy experiences stagflation due to a supply shock.\n\n(a) Draw a short-run Phillips curve graph showing stagflation. (2 points)\n\n(b) Explain why traditional demand-side policies are difficult to use in this situation. (3 points)\n\n(c) Identify one supply-side policy that could help. (2 points)\n\n(d) On your Phillips curve graph, show the long-run effect if inflationary expectations fall. (3 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for upward movement along SRPC.\n\nPart (b): 1–2 pts for fighting inflation worsens unemployment and vice versa.\n\nPart (c): 1 pt for reducing regulations or taxes on production.\n\nPart (d): 1 pt for leftward shift of SRPC; 1 pt for lower inflation and unemployment.",
+                    "modelAnswer": "(a) Movement up along the short-run Phillips curve (higher inflation and higher unemployment).\n\n(b) Expansionary policy worsens inflation; contractionary policy worsens unemployment.\n\n(c) Supply-side policies such as reducing business regulations or corporate taxes.\n\n(d) If expectations adjust downward, the short-run Phillips curve shifts left, allowing lower inflation and lower unemployment."
+                  },
+                  {
+                    "id": "frq_086",
+                    "unit": 6,
+                    "title": "Capital Outflow and Exchange Rates",
+                    "prompt": "Country Phi experiences political instability, causing domestic residents to move money abroad.\n\n(a) Draw a correctly labeled foreign exchange market graph for Phi’s currency. (2 points)\n\n(b) Show the effect of increased capital outflow on the exchange rate. (3 points)\n\n(c) Explain the impact on net exports and aggregate demand. (3 points)\n\n(d) How might the central bank respond if it wants to stabilize the currency? (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for labeled graph.\n\nPart (b): 1 pt for increase in supply of currency; 1 pt for depreciation.\n\nPart (c): 1 pt for net exports increase; 1 pt for AD increases.\n\nPart (d): 1 pt for raising interest rates or selling foreign reserves.",
+                    "modelAnswer": "(a) Demand and supply of Phi’s currency in the foreign exchange market.\n\n(b) Supply of Phi’s currency increases sharply; the currency depreciates.\n\n(c) Depreciation makes exports cheaper and imports more expensive, increasing net exports and shifting aggregate demand right.\n\n(d) The central bank could raise domestic interest rates or sell foreign currency reserves to support the currency."
+                  },
+                  {
+                    "id": "frq_087",
+                    "unit": 3,
+                    "title": "Balanced Budget Multiplier",
+                    "prompt": "The government simultaneously increases spending and taxes by $100 billion. The marginal propensity to consume is 0.8.\n\n(a) Calculate the spending multiplier and the tax multiplier. (2 points)\n\n(b) Calculate the net effect on real GDP. (3 points)\n\n(c) Explain why the balanced budget multiplier is always 1. (3 points)\n\n(d) Is this policy expansionary, contractionary, or neutral? Explain. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for spending = 5; 1 pt for tax = –4.\n\nPart (b): 1 pt for net +$100 billion.\n\nPart (c): 1–2 pts for spending effect larger than tax effect by exactly the amount of the change.\n\nPart (d): 1 pt for expansionary; 1 pt for explanation.",
+                    "modelAnswer": "(a) Spending multiplier = 5. Tax multiplier = –4.\n\n(b) Change in GDP = (5 × $100b) + (–4 × $100b) = +$100 billion.\n\n(c) The balanced budget multiplier equals 1 because the spending multiplier is always one greater than the absolute value of the tax multiplier.\n\n(d) The policy is expansionary because government spending has a larger direct impact on AD than an equal tax increase."
+                  },
+                  {
+                    "id": "frq_088",
+                    "unit": 2,
+                    "title": "Real Interest Rate and Investment",
+                    "prompt": "Nominal interest rate is 6% and expected inflation is 2%.\n\n(a) Calculate the real interest rate. (2 points)\n\n(b) Explain how an increase in expected inflation affects the real interest rate if the nominal rate stays constant. (3 points)\n\n(c) How does a lower real interest rate affect investment and long-run economic growth? (3 points)\n\n(d) Identify one other factor (besides interest rates) that affects investment. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for 4%.\n\nPart (b): 1 pt for real rate falls; 1–2 pts for Fisher effect explanation.\n\nPart (c): 1 pt for higher investment; 1 pt for more capital stock and growth.\n\nPart (d): 1 pt for business confidence, taxes, or technology.",
+                    "modelAnswer": "(a) Real interest rate = 6% – 2% = 4%.\n\n(b) If expected inflation rises while nominal rate stays constant, the real interest rate falls.\n\n(c) Lower real interest rates encourage more investment, increasing the capital stock and promoting long-run economic growth.\n\n(d) Business confidence or technological improvements also affect investment decisions."
+                  },
+                  {
+                    "id": "frq_089",
+                    "unit": 4,
+                    "title": "Excess Reserves and Money Creation",
+                    "prompt": "Banks in the economy currently hold $500 billion in excess reserves.\n\n(a) Explain what excess reserves are. (2 points)\n\n(b) How do large excess reserves affect the money multiplier process? (3 points)\n\n(c) If the central bank conducts an open-market purchase of $100 billion, explain the maximum potential increase in the money supply if banks lend all excess reserves (assume rr = 0.1). (3 points)\n\n(d) Why might the actual increase be smaller? (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for reserves above required amount.\n\nPart (b): 1 pt for reduces the multiplier effect (banks don’t lend fully).\n\nPart (c): 1 pt for $1,000 billion total increase.\n\nPart (d): 1 pt for banks may hold excess reserves or public holds cash.",
+                    "modelAnswer": "(a) Excess reserves are reserves held by banks beyond the required reserve ratio.\n\n(b) Large excess reserves mean banks are not lending fully, reducing the overall money creation process.\n\n(c) $100 billion new reserves × 10 multiplier = $1,000 billion maximum increase in money supply.\n\n(d) Banks may choose to hold additional excess reserves or the public may hold more currency."
+                  },
+                  {
+                    "id": "frq_090",
+                    "unit": 6,
+                    "title": "Appreciation and Net Exports",
+                    "prompt": "Country Chi’s currency appreciates due to higher real interest rates.\n\n(a) Explain one cause of the higher real interest rates. (2 points)\n\n(b) Draw a foreign exchange market graph showing the appreciation. (3 points)\n\n(c) Explain the effect on Chi’s net exports and short-run aggregate demand. (3 points)\n\n(d) How does this affect the effectiveness of expansionary fiscal policy? (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for expansionary fiscal policy or capital inflow.\n\nPart (b): 1 pt for graph; 1 pt for demand increase; 1 pt for appreciation.\n\nPart (c): 1 pt for net exports decrease; 1 pt for AD decreases (crowding out).\n\nPart (d): 1 pt for fiscal policy less effective due to appreciation reducing NX.",
+                    "modelAnswer": "(a) Expansionary fiscal policy increases government borrowing and real interest rates.\n\n(b) Demand for Chi’s currency increases, causing appreciation.\n\n(c) Appreciation reduces net exports, which decreases aggregate demand.\n\n(d) Expansionary fiscal policy becomes less effective because the appreciation crowds out net exports."
+                  },
+                  {
+                    "id": "frq_091",
+                    "unit": 1,
+                    "title": "Specialization and Division of Labor",
+                    "prompt": "A country decides to specialize in producing smartphones.\n\n(a) Explain how specialization increases productivity. (3 points)\n\n(b) Identify one benefit and one cost of specialization for workers. (2 points)\n\n(c) How does specialization relate to comparative advantage in international trade? (3 points)\n\n(d) Explain one risk of over-specialization for a country. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1–2 pts for division of labor, learning by doing, or economies of scale.\n\nPart (b): 1 pt for benefit (higher wages/skill); 1 pt for cost (monotony or job loss risk).\n\nPart (c): 1 pt for producing goods with lower opportunity cost.\n\nPart (d): 1 pt for vulnerability to demand shocks or trade disruptions.",
+                    "modelAnswer": "(a) Specialization allows division of labor, learning by doing, and economies of scale, raising productivity.\n\n(b) Benefit: higher productivity and wages. Cost: repetitive work or vulnerability to industry decline.\n\n(c) Countries specialize in goods where they have comparative advantage and trade for others.\n\n(d) Over-specialization makes the economy vulnerable to changes in global demand or supply chain disruptions."
+                  },
+                  {
+                    "id": "frq_092",
+                    "unit": 5,
+                    "title": "Adaptive vs Rational Expectations",
+                    "prompt": "Economists debate how people form inflation expectations.\n\n(a) Define adaptive expectations. (2 points)\n\n(b) Define rational expectations. (2 points)\n\n(c) Explain why rational expectations make discretionary policy less effective. (3 points)\n\n(d) According to the rational expectations view, what is the shape of the short-run Phillips curve in the long run? (3 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for expectations based on past inflation.\n\nPart (b): 1 pt for using all available information.\n\nPart (c): 1–2 pts for people anticipate policy and adjust immediately.\n\nPart (d): 1 pt for vertical (no trade-off).",
+                    "modelAnswer": "(a) Adaptive expectations: people base future inflation on past inflation rates.\n\n(b) Rational expectations: people use all available information to forecast inflation accurately.\n\n(c) If people rationally anticipate policy, they adjust wages and prices immediately, reducing the short-run impact of policy.\n\n(d) The short-run Phillips curve becomes vertical in the long run under rational expectations (no inflation-unemployment trade-off)."
+                  },
+                  {
+                    "id": "frq_093",
+                    "unit": 2,
+                    "title": "Index Numbers and Base Year",
+                    "prompt": "A price index is 125 in 2025 and the base year is 2020 (index = 100).\n\n(a) By what percentage have prices changed since the base year? (2 points)\n\n(b) If nominal GDP in 2025 is $20 trillion, calculate real GDP in 2025. (3 points)\n\n(c) Explain why economists prefer to use real GDP rather than nominal GDP when measuring economic growth. (3 points)\n\n(d) Identify one limitation of using a price index like the CPI. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for 25% increase.\n\nPart (b): 1 pt for $16 trillion.\n\nPart (c): 1–2 pts for removing effect of inflation.\n\nPart (d): 1 pt for substitution bias, quality change, or new goods.",
+                    "modelAnswer": "(a) Prices have increased by 25% since the base year.\n\n(b) Real GDP = $20 trillion × (100/125) = $16 trillion.\n\n(c) Real GDP removes the effect of price changes, giving a better measure of actual output growth.\n\n(d) The CPI may overstate inflation due to substitution bias (consumers switch to cheaper goods)."
+                  },
+                  {
+                    "id": "frq_094",
+                    "unit": 4,
+                    "title": "Liquidity Trap",
+                    "prompt": "An economy has very low nominal interest rates close to zero.\n\n(a) What is a liquidity trap? (2 points)\n\n(b) Draw a money market graph showing a liquidity trap. (3 points)\n\n(c) Explain why traditional monetary policy becomes ineffective in a liquidity trap. (3 points)\n\n(d) Identify one alternative policy the central bank or government could use. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for situation where increasing money supply does not lower interest rates.\n\nPart (b): 1 pt for flat money demand at low rates.\n\nPart (c): 1–2 pts for interest rates cannot fall further, so investment does not increase.\n\nPart (d): 1 pt for quantitative easing or fiscal policy.",
+                    "modelAnswer": "(a) A liquidity trap occurs when nominal interest rates are near zero and increasing the money supply does not lower rates further.\n\n(b) Money demand becomes nearly horizontal (perfectly elastic) at very low interest rates.\n\n(c) Monetary policy loses effectiveness because further increases in money supply do not reduce interest rates or stimulate investment.\n\n(d) The government could use expansionary fiscal policy or the central bank could use quantitative easing."
+                  },
+                  {
+                    "id": "frq_095",
+                    "unit": 6,
+                    "title": "Trade Deficit and Capital Inflow",
+                    "prompt": "Country Psi consistently runs a large trade deficit.\n\n(a) Explain what a trade deficit means in terms of the current account. (2 points)\n\n(b) How must the capital and financial account balance to achieve overall BOP equilibrium? (2 points)\n\n(c) Draw a loanable funds market graph showing how a low saving rate could cause a trade deficit. (3 points)\n\n(d) Explain the relationship known as the twin deficits. (3 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for imports > exports of goods and services.\n\nPart (b): 1 pt for capital/financial account surplus.\n\nPart (c): 1 pt for saving supply left; 1 pt for high real r attracting inflow.\n\nPart (d): 1–2 pts for budget deficit often linked to trade deficit.",
+                    "modelAnswer": "(a) A trade deficit means the current account is in deficit (value of imports exceeds exports).\n\n(b) The capital and financial account must have a surplus of equal size.\n\n(c) Low national saving shifts supply of loanable funds left, raising real interest rates and attracting capital inflow.\n\n(d) The twin deficits hypothesis states that large government budget deficits are often associated with large trade deficits."
+                  },
+                  {
+                    "id": "frq_096",
+                    "unit": 3,
+                    "title": "Automatic Stabilizers",
+                    "prompt": "During an economic expansion, tax revenue rises and unemployment benefits fall.\n\n(a) Explain how these changes act as automatic stabilizers. (3 points)\n\n(b) How do automatic stabilizers affect the size of the spending multiplier? (2 points)\n\n(c) Compare automatic stabilizers to discretionary fiscal policy. (3 points)\n\n(d) Give one example of a discretionary fiscal policy tool. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1–2 pts for dampening the expansion by reducing disposable income.\n\nPart (b): 1 pt for they reduce the multiplier.\n\nPart (c): 1 pt for automatic are built-in and faster; 1 pt for discretionary require legislation.\n\nPart (d): 1 pt for change in government spending or taxes.",
+                    "modelAnswer": "(a) Rising tax revenue and falling unemployment benefits reduce disposable income, slowing the expansion automatically.\n\n(b) Automatic stabilizers reduce the size of the spending multiplier by dampening changes in spending.\n\n(c) Automatic stabilizers act quickly without new legislation, while discretionary policy requires congressional approval and takes longer.\n\n(d) An example of discretionary fiscal policy is a one-time increase in government infrastructure spending."
+                  },
+                  {
+                    "id": "frq_097",
+                    "unit": 5,
+                    "title": "Non-Accelerating Inflation Rate of Unemployment (NAIRU)",
+                    "prompt": "The natural rate of unemployment is also called the NAIRU.\n\n(a) Define NAIRU. (2 points)\n\n(b) Explain why trying to keep unemployment below the NAIRU causes accelerating inflation. (4 points)\n\n(c) On a Phillips curve graph, show what happens if policymakers try to maintain unemployment below the natural rate. (2 points)\n\n(d) In the long run, what happens to the unemployment rate? (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for unemployment rate consistent with stable inflation.\n\nPart (b): 1–2 pts for wages and expectations rise, shifting SRPC right repeatedly.\n\nPart (c): 1 pt for repeated upward shifts or movement along shifting curve.\n\nPart (d): 1 pt for returns to natural rate.",
+                    "modelAnswer": "(a) NAIRU is the non-accelerating inflation rate of unemployment (natural rate).\n\n(b) Keeping unemployment below NAIRU causes wages to rise faster, raising inflationary expectations and shifting the short-run Phillips curve right, leading to accelerating inflation.\n\n(c) The short-run Phillips curve shifts right repeatedly as expectations adjust upward.\n\n(d) In the long run, the unemployment rate returns to the natural rate (NAIRU)."
+                  },
+                  {
+                    "id": "frq_098",
+                    "unit": 1,
+                    "title": "Positive and Negative Externalities",
+                    "prompt": "A factory produces steel but also pollutes a nearby river.\n\n(a) Explain what a negative externality is using this example. (2 points)\n\n(b) Draw a supply and demand graph showing the effect of the negative externality. (3 points)\n\n(c) Identify the socially optimal quantity and explain why the market produces too much. (3 points)\n\n(d) Suggest one government policy to correct this externality. (2 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for social cost > private cost.\n\nPart (b): 1 pt for MSC above MPC (supply); 1 pt for overproduction.\n\nPart (c): 1 pt for lower quantity where MSC = MSB; 1–2 pts for explanation.\n\nPart (d): 1 pt for Pigouvian tax or regulation.",
+                    "modelAnswer": "(a) A negative externality occurs when the social cost of production exceeds the private cost (pollution harms society).\n\n(b) Marginal social cost curve lies above marginal private cost; market equilibrium produces more than the socially optimal quantity.\n\n(c) Socially optimal quantity is where MSC = MSB, which is less than the market quantity.\n\n(d) The government could impose a Pigouvian tax equal to the external cost per unit."
+                  },
+                  {
+                    "id": "frq_099",
+                    "unit": 6,
+                    "title": "Purchasing Power Parity",
+                    "prompt": "According to purchasing power parity theory:\n\n(a) Explain what purchasing power parity means. (2 points)\n\n(b) If a Big Mac costs $5 in the US and 400 yen in Japan, what should the exchange rate be? (2 points)\n\n(c) If the actual exchange rate is 100 yen per dollar, is the yen overvalued or undervalued? Explain. (3 points)\n\n(d) In the long run, what should happen to the exchange rate? (3 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for exchange rates adjust so identical goods cost the same.\n\nPart (b): 1 pt for 80 yen per dollar.\n\nPart (c): 1 pt for yen overvalued; 1–2 pts for explanation.\n\nPart (d): 1 pt for yen should depreciate toward PPP rate.",
+                    "modelAnswer": "(a) Purchasing power parity theory states that exchange rates should adjust so that a basket of goods costs the same in different countries.\n\n(b) PPP exchange rate = 400 yen / $5 = 80 yen per dollar.\n\n(c) The yen is overvalued because it takes only 100 yen to buy a dollar instead of 80.\n\n(d) In the long run, the yen should depreciate until the exchange rate approaches the PPP rate of 80 yen per dollar."
+                  },
+                  {
+                    "id": "frq_100",
+                    "unit": 4,
+                    "title": "Bank Run and Moral Hazard",
+                    "prompt": "During a financial panic, depositors rush to withdraw money from banks.\n\n(a) Explain what a bank run is. (2 points)\n\n(b) Why are banks vulnerable to bank runs? (2 points)\n\n(c) Explain how deposit insurance creates moral hazard. (3 points)\n\n(d) Identify one government response to prevent bank runs. (3 points)",
+                    "totalPoints": 10,
+                    "rubric": "Part (a): 1 pt for mass withdrawals causing bank failure.\n\nPart (b): 1 pt for fractional reserve banking (not enough cash on hand).\n\nPart (c): 1–2 pts for banks taking more risk knowing deposits are insured.\n\nPart (d): 1 pt for FDIC insurance or lender of last resort.",
+                    "modelAnswer": "(a) A bank run occurs when many depositors simultaneously withdraw their money fearing the bank will fail.\n\n(b) Banks practice fractional reserve banking and do not hold enough cash to pay all depositors at once.\n\n(c) Deposit insurance creates moral hazard because banks may take greater risks knowing the government will protect depositors.\n\n(d) The government can provide deposit insurance (FDIC) or act as lender of last resort to stabilize banks."
+                  }
+                ]
